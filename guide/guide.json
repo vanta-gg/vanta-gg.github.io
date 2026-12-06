@@ -1,6 +1,6 @@
 {
  "Schema": 1,
- "Updated": "2026-12-05",
+ "Updated": "2026-12-06",
  "Tips": [
   {
    "Title": "Run your monitor at its full refresh rate, from the graphics card",
@@ -190,7 +190,7 @@
    "Tier": "1440p / 4K"
   }
  ],
- "RamSource": "Capital and Compute RAM tracker, December 5, 2026",
+ "RamSource": "Capital and Compute RAM tracker, December 6, 2026",
  "RamSourceUrl": "https://capitalandcompute.net/memory-prices/",
  "Ram": [
   {
@@ -735,26 +735,6 @@
    "SourceUrl": "https://www.techspot.com/news/114831-nand-shortages-making-switch-2-game-cards-up.html",
    "Date": "2026-12-05",
    "Auto": true
-  },
-  {
-   "Tag": "CPU",
-   "Hot": false,
-   "Title": "Leaked AMD Zen 6 'Olympic Ridge' overclocking features reveal per-chiplet control and individual core clock floors — potentially significant features for stability and higher overclocking limits",
-   "Body": "A developer has uncovered various new overclocking features for AMD's upcoming Zen 6 desktop CPUs, including per-chiplet control.",
-   "SourceName": "Tom's Hardware",
-   "SourceUrl": "https://www.tomshardware.com/pc-components/cpus/leaked-amd-zen-6-olympic-ridge-overclocking-features-reveal-per-chiplet-control-and-individual-core-clock-floors-potentially-significant-features-for-stability-and-higher-overclocking-limits",
-   "Date": "2026-12-02",
-   "Auto": true
-  },
-  {
-   "Tag": "RAM",
-   "Hot": false,
-   "Title": "AMD CTO says high RAM prices ‘will free up more memory for servers’ as desktop PC market declines",
-   "Body": "AMD's CTO Mark Papermaster says AMD's client revenue will decline over the next year, but, optimistically, that frees up more RAM for servers.",
-   "SourceName": "Tom's Hardware",
-   "SourceUrl": "https://www.tomshardware.com/pc-components/cpus/amd-cto-says-high-ram-prices-will-free-up-for-memory-for-servers-as-desktop-pc-market-declines-warns-of-decline-across-its-entire-set-of-skus-due-to-memory-shortage",
-   "Date": "2026-12-02",
-   "Auto": true
   }
  ],
  "UpgradeTips": [
@@ -836,7 +816,6 @@
    "Premium price": "Precio premium",
    "Processors": "Procesadores",
    "QD-OLED at 500 Hz for less.": "QD-OLED a 500 Hz por menos.",
-   "RAM": "RAM",
    "Rapid trigger without the cable.": "Rapid trigger sin cable.",
    "Read the exact parts list": "Lee la lista exacta de piezas",
    "Registry cleaners": "Limpiadores de registro",
@@ -1105,7 +1084,6 @@
    "Premium price": "Preço premium",
    "Processors": "Processadores",
    "QD-OLED at 500 Hz for less.": "QD-OLED a 500 Hz por menos.",
-   "RAM": "RAM",
    "Rapid trigger without the cable.": "Rapid trigger sem fio.",
    "Read the exact parts list": "Leia a lista exata de peças",
    "Registry cleaners": "Limpadores de registro",
