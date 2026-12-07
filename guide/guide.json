@@ -1,6 +1,6 @@
 {
  "Schema": 1,
- "Updated": "2026-12-06",
+ "Updated": "2026-12-07",
  "Tips": [
   {
    "Title": "Run your monitor at its full refresh rate, from the graphics card",
@@ -190,7 +190,7 @@
    "Tier": "1440p / 4K"
   }
  ],
- "RamSource": "Capital and Compute RAM tracker, December 6, 2026",
+ "RamSource": "Capital and Compute RAM tracker, December 7, 2026",
  "RamSourceUrl": "https://capitalandcompute.net/memory-prices/",
  "Ram": [
   {
@@ -715,6 +715,26 @@
    "SourceName": "Club386",
    "SourceUrl": "https://www.club386.com/amd-gpu-supply-falls-by-up-to-50-percent-rumour/",
    "Date": "2026-11-12"
+  },
+  {
+   "Tag": "RAM",
+   "Hot": false,
+   "Title": "Intel Core 2000 'Raptor Lake Next' desktop and mobile SKU leak reveals almost identical specs to older Raptor Lake CPUs — chips said to offer affordable DDR4-compatible alternatives to Nova Lake chips",
+   "Body": "Leaks of the Intel Core 2000 line up looks like it's a very slightly upgraded and rebranded 13th- and 14th-gen Raptor Lake CPUs.",
+   "SourceName": "Tom's Hardware",
+   "SourceUrl": "https://www.tomshardware.com/pc-components/cpus/intel-core-2000-raptor-lake-next-desktop-and-mobile-sku-leak-reveals-almost-identical-specs-to-older-raptor-lake-cpus-chips-said-to-offer-affordable-ddr4-compatible-alternatives-to-nova-lake-chips",
+   "Date": "2026-12-07",
+   "Auto": true
+  },
+  {
+   "Tag": "Coming",
+   "Hot": false,
+   "Title": "Intel may launch Nova Lake-S and Raptor Lake Next in February, skipping CES 2027",
+   "Body": "According to prolific tipster Jaykihn, the entire single-compute-tile Nova Lake-S lineup, from entry-level 6-core chips to the high-end 28-core Core Ultra 9 4970K BFC and Core Ultra 9 4950K, will be announced on the…",
+   "SourceName": "TechSpot",
+   "SourceUrl": "https://www.techspot.com/news/114840-intel-may-launch-nova-lake-s-raptor-lake.html",
+   "Date": "2026-12-06",
+   "Auto": true
   },
   {
    "Tag": "GPU",
