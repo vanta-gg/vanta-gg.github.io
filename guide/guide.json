@@ -1,6 +1,6 @@
 {
  "Schema": 1,
- "Updated": "2026-12-07",
+ "Updated": "2026-12-08",
  "Tips": [
   {
    "Title": "Run your monitor at its full refresh rate, from the graphics card",
@@ -190,7 +190,7 @@
    "Tier": "1440p / 4K"
   }
  ],
- "RamSource": "Capital and Compute RAM tracker, December 7, 2026",
+ "RamSource": "Capital and Compute RAM tracker, December 8, 2026",
  "RamSourceUrl": "https://capitalandcompute.net/memory-prices/",
  "Ram": [
   {
@@ -699,15 +699,6 @@
  ],
  "News": [
   {
-   "Tag": "Storage",
-   "Hot": false,
-   "Title": "SSD prices are climbing too",
-   "Body": "Some SSD contract prices are up 303% in a year, with another 15 to 20% expected this quarter.",
-   "SourceName": "Notebookcheck",
-   "SourceUrl": "https://www.notebookcheck.net/SSD-prices-explode-by-303-in-a-year-as-AI-fuels-NAND-flash-shortage.1433261.0.html",
-   "Date": "2026-11-07"
-  },
-  {
    "Tag": "GPU",
    "Hot": false,
    "Title": "Radeon cards may get scarcer until January",
@@ -715,6 +706,26 @@
    "SourceName": "Club386",
    "SourceUrl": "https://www.club386.com/amd-gpu-supply-falls-by-up-to-50-percent-rumour/",
    "Date": "2026-11-12"
+  },
+  {
+   "Tag": "Coming",
+   "Hot": false,
+   "Title": "Intel Core Ultra 9 4950K shows off its large NPU in Geekbench AI leak",
+   "Body": "Intel's upcoming Core Ultra 9 4950K from the Nova Lake family has popped up on Geekbench, showing an NPU that's multiple times faster than Arrow Lake.",
+   "SourceName": "Tom's Hardware",
+   "SourceUrl": "https://www.tomshardware.com/pc-components/cpus/intel-core-ultra-9-4950k-shows-off-its-large-npu-in-geekbench-ai-leak-28-core-nova-lake-cpu-surfaces-in-benchmark-rankings-ahead-of-release",
+   "Date": "2026-12-08",
+   "Auto": true
+  },
+  {
+   "Tag": "RAM",
+   "Hot": false,
+   "Title": "Things not expensive enough for you yet? Samsung has just the thing, with a reported 20% hike in DRAM prices – happy holidays, everyone",
+   "Body": "Bah, humbug, and so on.",
+   "SourceName": "PC Gamer",
+   "SourceUrl": "https://www.pcgamer.com/hardware/memory/things-not-expensive-enough-for-you-yet-samsung-has-just-the-thing-with-a-reported-20-percent-hike-in-dram-prices-happy-holidays-everyone/",
+   "Date": "2026-12-08",
+   "Auto": true
   },
   {
    "Tag": "RAM",
@@ -727,32 +738,12 @@
    "Auto": true
   },
   {
-   "Tag": "Coming",
-   "Hot": false,
-   "Title": "Intel may launch Nova Lake-S and Raptor Lake Next in February, skipping CES 2027",
-   "Body": "According to prolific tipster Jaykihn, the entire single-compute-tile Nova Lake-S lineup, from entry-level 6-core chips to the high-end 28-core Core Ultra 9 4970K BFC and Core Ultra 9 4950K, will be announced on the…",
-   "SourceName": "TechSpot",
-   "SourceUrl": "https://www.techspot.com/news/114840-intel-may-launch-nova-lake-s-raptor-lake.html",
-   "Date": "2026-12-06",
-   "Auto": true
-  },
-  {
    "Tag": "GPU",
    "Hot": false,
    "Title": "Best Buy slashes $890 off the RTX 5070-powered HP HyperX Omen 15 gaming laptop — 16-core Ryzen 9 8940HX, 180 Hz 2.5K display, and upgradeable memory",
    "Body": "The HP HyperX Omen 15 combines a 16-core Ryzen 9 processor, RTX 5070 graphics, and an 180 Hz 2.5K display to deliver a compelling gaming experience.",
    "SourceName": "Tom's Hardware",
    "SourceUrl": "https://www.tomshardware.com/laptops/gaming-laptops/best-buy-slashes-usd890-off-the-rtx-5070-powered-hp-hyperx-omen-15-gaming-laptop-16-core-ryzen-9-8940hx-180-hz-2-5k-display-and-upgradeable-memory",
-   "Date": "2026-12-05",
-   "Auto": true
-  },
-  {
-   "Tag": "Storage",
-   "Hot": true,
-   "Title": "NAND shortages are making Switch 2 game cards up to twice as costly as a game-key card",
-   "Body": "Kirby and the World Beyond is the first fully Nintendo-published game to use a game-key card, which only unlocks a digital download, and the physical version costs a $10 premium.",
-   "SourceName": "TechSpot",
-   "SourceUrl": "https://www.techspot.com/news/114831-nand-shortages-making-switch-2-game-cards-up.html",
    "Date": "2026-12-05",
    "Auto": true
   }
@@ -841,15 +832,12 @@
    "Registry cleaners": "Limpiadores de registro",
    "Run your monitor at its full refresh rate, from the graphics card": "Usa el monitor a su frecuencia máxima, conectado a la tarjeta gráfica",
    "Ryzen 7 7800X3D + RTX 5070, 32 GB, about $1,400 – $1,530": "Ryzen 7 7800X3D + RTX 5070, 32 GB, unos $1,400 – $1,530",
-   "SSD prices are climbing too": "Los SSD también suben",
    "See BIOS steps": "Ver pasos de BIOS",
    "Service network and cooling": "Red de servicio técnico y refrigeración",
-   "Some SSD contract prices are up 303% in a year, with another 15 to 20% expected this quarter.": "Algunos precios de contrato de SSD subieron un 303% en un año, y se espera otro 15 a 20% este trimestre.",
    "Some parts are Lenovo's own": "Algunas piezas son propias de Lenovo",
    "Standard boards, PSUs and cases you can upgrade": "Placas, fuentes y cajas estándar que puedes mejorar",
    "Standard motherboard and case sizes, so you can upgrade later.": "Placa base y caja de tamaño estándar, para poder mejorar después.",
    "Still the one to buy for games.": "Sigue siendo el que hay que comprar para jugar.",
-   "Storage": "Almacenamiento",
    "The 1440p sweet spot for most players.": "El punto ideal en 1440p para la mayoría.",
    "The Windows settings that still measurably help. On laptops, use Best performance only when plugged in.": "Los ajustes de Windows que todavía ayudan de forma medible. En portátiles, usa Mejor rendimiento solo enchufado.",
    "The best PC gaming headset in lab tests.": "Los mejores auriculares para PC en pruebas de laboratorio.",
@@ -1109,15 +1097,12 @@
    "Registry cleaners": "Limpadores de registro",
    "Run your monitor at its full refresh rate, from the graphics card": "Use o monitor na taxa máxima, ligado na placa de vídeo",
    "Ryzen 7 7800X3D + RTX 5070, 32 GB, about $1,400 – $1,530": "Ryzen 7 7800X3D + RTX 5070, 32 GB, cerca de US$ 1.400 – 1.530",
-   "SSD prices are climbing too": "Os SSDs também estão subindo",
    "See BIOS steps": "Ver passos da BIOS",
    "Service network and cooling": "Rede de assistência e refrigeração",
-   "Some SSD contract prices are up 303% in a year, with another 15 to 20% expected this quarter.": "Alguns preços de contrato de SSD subiram 303% em um ano, e se espera mais 15 a 20% neste trimestre.",
    "Some parts are Lenovo's own": "Algumas peças são próprias da Lenovo",
    "Standard boards, PSUs and cases you can upgrade": "Placas, fontes e gabinetes padrão que você pode trocar",
    "Standard motherboard and case sizes, so you can upgrade later.": "Placa-mãe e gabinete em tamanho padrão, para fazer upgrade depois.",
    "Still the one to buy for games.": "Ainda é o que comprar para jogos.",
-   "Storage": "Armazenamento",
    "The 1440p sweet spot for most players.": "O ponto ideal em 1440p para a maioria.",
    "The Windows settings that still measurably help. On laptops, use Best performance only when plugged in.": "Os ajustes do Windows que ainda ajudam de forma medível. Em notebooks, use Melhor desempenho só na tomada.",
    "The best PC gaming headset in lab tests.": "O melhor headset para PC em testes de laboratório.",
