@@ -544,6 +544,20 @@ body { background: var(--void); }
 .shotcard { padding: 10px; }
 .shotcard .in { border-radius: 14px; overflow: hidden; aspect-ratio: 1280 / 800; }
 .shotcard img { width: 100%; height: 100%; object-fit: cover; object-position: top left; }
+
+/* film */
+.film { position: relative; margin-top: clamp(34px, 5vw, 56px); border-radius: 26px; padding: 1px; background: linear-gradient(160deg, rgba(255,255,255,.5), rgba(255,255,255,.12) 12%, rgba(255,255,255,.04) 50%, rgba(255,255,255,.18)); box-shadow: 0 60px 140px -40px rgba(0,0,0,.9), 0 0 160px -40px rgba(124,108,255,.75); }
+.film .in { position: relative; border-radius: 25px; overflow: hidden; aspect-ratio: 16 / 9; background: #080916; }
+.film video { display: block; width: 100%; height: 100%; object-fit: cover; }
+.film .play { position: absolute; inset: 0; display: grid; place-items: center; border: 0; padding: 0; cursor: pointer; background: radial-gradient(60% 60% at 50% 50%, rgba(8,9,22,0), rgba(8,9,22,.35)); transition: opacity .5s var(--ease); }
+.film .play span { display: grid; place-items: center; width: clamp(76px, 9vw, 108px); height: clamp(76px, 9vw, 108px); border-radius: 50%; color: #fff;
+  background: linear-gradient(165deg, rgba(255,255,255,.28), rgba(255,255,255,.08)); backdrop-filter: blur(20px) saturate(160%); -webkit-backdrop-filter: blur(20px) saturate(160%);
+  box-shadow: inset 0 1px 0 rgba(255,255,255,.55), inset 0 0 0 1px rgba(255,255,255,.2), 0 24px 60px -16px rgba(0,0,0,.8), 0 0 60px -10px rgba(142,123,255,.9); transition: transform .4s var(--ease); }
+.film .play:hover span { transform: scale(1.07); }
+.film .play svg { width: 34%; height: 34%; margin-left: 6%; }
+.film.on .play { opacity: 0; pointer-events: none; }
+.film .len { position: absolute; left: 18px; bottom: 16px; padding: 6px 12px; border-radius: 10px; font-size: 13.5px; font-weight: 600; color: #E9E7FF; background: rgba(10,10,22,.55); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); box-shadow: inset 0 0 0 1px rgba(255,255,255,.14); transition: opacity .4s; }
+.film.on .len { opacity: 0; }
 </style>
 <script>document.documentElement.classList.add("js");</script>
 </head>
@@ -583,7 +597,7 @@ body { background: var(--void); }
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 20h14"/></svg>
         Download for Windows
       </a>
-      <a class="btn" href="#tour">See the app</a>
+      <a class="btn" href="#film"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.8v14.4a1 1 0 0 0 1.5.86l11.7-7.2a1 1 0 0 0 0-1.72L8.5 3.94A1 1 0 0 0 7 4.8z"/></svg>Watch the video</a>
     </div>
     <div class="chips">
       <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Free, no ads</span>
@@ -606,6 +620,23 @@ body { background: var(--void); }
       <div class="stat rv" style="--d:.08s"><b><span data-count="5">5</span><small>min</small></b><span>of instant replay behind one key, kept on your drive, not in memory</span></div>
       <div class="stat rv" style="--d:.16s"><b><span data-count="0">0</span><small>frames</small></b><span>taken from your game: the video chip does the recording</span></div>
       <div class="stat rv" style="--d:.24s"><b><span data-count="1">1</span><small>click</small></b><span>to undo every change, back to exactly how your PC was</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="ch" id="film">
+  <div class="wrap">
+    <div class="shead">
+      <p class="label rv">Watch</p>
+      <h2 class="rv">Vanta in 40 seconds.</h2>
+      <p class="lead rv">Real clips, the real app. Sound on.</p>
+    </div>
+    <div class="film rv" id="filmBox">
+      <div class="in">
+        <video id="filmVid" src="media/vanta-ad.mp4" poster="media/vanta-ad-poster.webp" preload="none" playsinline controls width="1920" height="1080" aria-label="Vanta in 40 seconds: saving a clip, the clips library and editor, Home, input lag fixes, debloat and everything else that's built in."></video>
+        <button class="play" id="filmPlay" type="button" aria-label="Play the video" data-goatcounter-click="film-play"><span><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.8v14.4a1 1 0 0 0 1.5.86l11.7-7.2a1 1 0 0 0 0-1.72L8.5 3.94A1 1 0 0 0 7 4.8z"/></svg></span></button>
+        <span class="len" aria-hidden="true">0:40</span>
+      </div>
     </div>
   </div>
 </section>
@@ -1243,6 +1274,11 @@ $$("[data-copy]").forEach(b => b.addEventListener("click", async () => {
 /* ---------- honesty meters and the toolkit spotlight ---------- */
 $$(".q").forEach(q => { if (!io) q.classList.add("in"); });
 $$(".tile").forEach(t => t.addEventListener("pointermove", e => { const r = t.getBoundingClientRect(); t.style.setProperty("--mx", (e.clientX - r.left) + "px"); t.style.setProperty("--my", (e.clientY - r.top) + "px"); }));
+</script>
+<script>
+(()=>{const box=document.getElementById('filmBox'),v=document.getElementById('filmVid'),b=document.getElementById('filmPlay');if(!v)return;
+v.controls=false;b.addEventListener('click',()=>{box.classList.add('on');v.controls=true;v.play().catch(()=>{});});
+v.addEventListener('ended',()=>{box.classList.remove('on');v.controls=false;});})();
 </script>
 <script data-goatcounter="https://pulseoptimizer.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </body>
