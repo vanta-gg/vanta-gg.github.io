@@ -1,6 +1,6 @@
 {
  "Schema": 1,
- "Updated": "2026-12-08",
+ "Updated": "2026-12-09",
  "Tips": [
   {
    "Title": "Run your monitor at its full refresh rate, from the graphics card",
@@ -190,7 +190,7 @@
    "Tier": "1440p / 4K"
   }
  ],
- "RamSource": "Capital and Compute RAM tracker, December 8, 2026",
+ "RamSource": "Capital and Compute RAM tracker, December 9, 2026",
  "RamSourceUrl": "https://capitalandcompute.net/memory-prices/",
  "Ram": [
   {
@@ -708,6 +708,36 @@
    "Date": "2026-11-12"
   },
   {
+   "Tag": "Storage",
+   "Hot": false,
+   "Title": "Global retail SSD shipments fell 19% in 2025 amid sky-high NAND prices",
+   "Body": "Retail SSD shipments worldwide took a 19% year-on-year hit thanks to high chip prices, lower demand, and NAND factories' continued focus on the enterprise space",
+   "SourceName": "Tom's Hardware",
+   "SourceUrl": "https://www.tomshardware.com/pc-components/ssds/global-retail-ssd-shipments-fell-19-percent-in-2025-amid-sky-high-nand-prices-seven-of-the-top-10-brands-are-now-chinese-as-smaller-firms-get-pushed-out",
+   "Date": "2026-12-09",
+   "Auto": true
+  },
+  {
+   "Tag": "Storage",
+   "Hot": false,
+   "Title": "NAND prices fell for the first time in nearly two years, and analysts now expect the memory crunch to ease sooner",
+   "Body": "The clearest signal came last month, when the contract price of a commodity NAND chip used in smartphones fell for the first time in nearly two years.",
+   "SourceName": "TechSpot",
+   "SourceUrl": "https://www.techspot.com/news/114889-memory-chip-prices-begin-fall-questions-mount-over.html",
+   "Date": "2026-12-09",
+   "Auto": true
+  },
+  {
+   "Tag": "CPU",
+   "Hot": false,
+   "Title": "AM4 vs. AM5: Is the Upgrade Worth It Yet? Ryzen 5800X3D vs. 9800X3D Gaming Bench",
+   "Body": "How much gaming performance are you leaving on the table with AM4?",
+   "SourceName": "TechSpot",
+   "SourceUrl": "https://www.techspot.com/review/3206-amd-am4-vs-am5-upgrade/",
+   "Date": "2026-12-09",
+   "Auto": true
+  },
+  {
    "Tag": "Coming",
    "Hot": false,
    "Title": "Intel Core Ultra 9 4950K shows off its large NPU in Geekbench AI leak",
@@ -735,16 +765,6 @@
    "SourceName": "Tom's Hardware",
    "SourceUrl": "https://www.tomshardware.com/pc-components/cpus/intel-core-2000-raptor-lake-next-desktop-and-mobile-sku-leak-reveals-almost-identical-specs-to-older-raptor-lake-cpus-chips-said-to-offer-affordable-ddr4-compatible-alternatives-to-nova-lake-chips",
    "Date": "2026-12-07",
-   "Auto": true
-  },
-  {
-   "Tag": "GPU",
-   "Hot": false,
-   "Title": "Best Buy slashes $890 off the RTX 5070-powered HP HyperX Omen 15 gaming laptop — 16-core Ryzen 9 8940HX, 180 Hz 2.5K display, and upgradeable memory",
-   "Body": "The HP HyperX Omen 15 combines a 16-core Ryzen 9 processor, RTX 5070 graphics, and an 180 Hz 2.5K display to deliver a compelling gaming experience.",
-   "SourceName": "Tom's Hardware",
-   "SourceUrl": "https://www.tomshardware.com/laptops/gaming-laptops/best-buy-slashes-usd890-off-the-rtx-5070-powered-hp-hyperx-omen-15-gaming-laptop-16-core-ryzen-9-8940hx-180-hz-2-5k-display-and-upgradeable-memory",
-   "Date": "2026-12-05",
    "Auto": true
   }
  ],
