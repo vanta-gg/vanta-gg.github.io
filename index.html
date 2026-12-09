@@ -36,7 +36,7 @@
   "isAccessibleForFree": true,
   "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
   "image": "https://vanta-gg.github.io/img/og.png",
-  "screenshot": "https://vanta-gg.github.io/img/shots/clips.webp"
+  "screenshot": "https://vanta-gg.github.io/img/shots/home.webp"
 }
 </script>
 <style>
@@ -456,11 +456,114 @@ footer a:hover { color: var(--text); }
   .js .rv { opacity: 1; transform: none; }
   .grain { display: none; }
 }
+
+/* ═════════ Glass: the same material as the app (v0.9.9) ═════════ */
+:root {
+  --void: #080916; --ink1: #0D0F22; --ink2: #12152B; --ink3: #1A1D36;
+  --dim: #A3A8C6; --faint: #737A9C; --text: #F4F5FB;
+  --v1: #C9C0FF; --v2: #9C8CFF; --v3: #7C6CFF; --vb: #A35BFF;
+  --prism: linear-gradient(100deg, #E2DBFF 0%, #A99CFF 35%, #8E7BFF 62%, #6FE3F5 100%);
+  --glass: linear-gradient(170deg, rgba(255,255,255,.105), rgba(255,255,255,.05) 45%, rgba(255,255,255,.03));
+  --rim: linear-gradient(160deg, rgba(255,255,255,.34), rgba(255,255,255,.13) 8%, rgba(255,255,255,.05) 40%, rgba(255,255,255,.04) 85%, rgba(255,255,255,.12));
+}
+body { background: var(--void); }
+.sky { position: fixed; inset: 0; z-index: -2; pointer-events: none; overflow: hidden; }
+.sky i { position: absolute; border-radius: 50%; }
+.sky i:nth-child(1) { width: 1300px; height: 1300px; left: -520px; top: -620px; background: radial-gradient(closest-side, rgba(123,60,255,.42), rgba(123,60,255,.15) 50%, transparent); animation: drift 26s ease-in-out infinite alternate; }
+.sky i:nth-child(2) { width: 1600px; height: 1600px; right: -640px; bottom: -900px; background: radial-gradient(closest-side, rgba(46,59,255,.4), rgba(46,59,255,.16) 45%, transparent); animation: drift 31s ease-in-out infinite alternate-reverse; }
+.sky i:nth-child(3) { width: 1000px; height: 1000px; left: 45%; top: 40%; background: radial-gradient(closest-side, rgba(0,184,212,.13), transparent); animation: drift 37s ease-in-out infinite alternate; }
+.sky i:nth-child(4) { width: 900px; height: 900px; right: -220px; top: -360px; background: radial-gradient(closest-side, rgba(163,91,255,.2), transparent); animation: drift 29s ease-in-out infinite alternate-reverse; }
+.sky::after { content: ""; position: absolute; inset: 0; background: radial-gradient(85% 90% at 50% 40%, transparent 55%, rgba(0,0,0,.45)); }
+.grain { opacity: .05; }
+
+/* every surface is a pane of glass: a frosted body, a sheen across the top, and a rim that catches the light */
+.panel, .tile, .faq details, .tab, .stat, .gl {
+  position: relative; background: var(--glass); border: 0 !important; border-radius: 22px;
+  -webkit-backdrop-filter: blur(18px) saturate(140%); backdrop-filter: blur(18px) saturate(140%);
+  box-shadow: 0 30px 80px -40px rgba(0,0,0,.8);
+}
+.panel::before, .tile::after, .faq details::before, .tab::before, .stat::before, .gl::before {
+  content: ""; position: absolute; inset: 0; border-radius: inherit; padding: 1px; background: var(--rim); pointer-events: none;
+  -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0); -webkit-mask-composite: xor; mask-composite: exclude;
+}
+.panel::after, .gl::after { content: ""; position: absolute; left: 0; right: 0; top: 0; height: 120px; max-height: 40%; border-radius: inherit; border-bottom-left-radius: 0; border-bottom-right-radius: 0; background: linear-gradient(rgba(255,255,255,.055), transparent); pointer-events: none; }
+.panel > *, .gl > * { position: relative; }
+.share .demo-tag { position: absolute; }
+.tile { border-radius: 20px; }
+.tile:hover { transform: translateY(-4px); }
+.tile .ic, .flist h3 .ic { background: linear-gradient(135deg, rgba(142,123,255,.35), rgba(163,91,255,.2)); color: #D9D2FF; border: 0; box-shadow: inset 0 1px 0 rgba(255,255,255,.25); }
+.faq details { border-radius: 18px; }
+.faq details[open] { background: linear-gradient(170deg, rgba(142,123,255,.16), rgba(255,255,255,.05)); }
+.tab { border-radius: 14px; backdrop-filter: none; box-shadow: none; }
+.tab[aria-selected="true"] { background: linear-gradient(90deg, rgba(124,108,255,.32), rgba(163,91,255,.14)); }
+.viewport, .status, .tl, .cmd, .seg { background: rgba(0,0,0,.28); border-color: rgba(255,255,255,.08); }
+.copy-btn { background: rgba(255,255,255,.07); }
+.fixes li, .share .opt { background: rgba(255,255,255,.04); border-color: rgba(255,255,255,.09); }
+
+/* buttons: the app's violet, glossy */
+.btn { border-radius: 14px; background: rgba(255,255,255,.06); border-color: rgba(255,255,255,.16); -webkit-backdrop-filter: blur(12px); backdrop-filter: blur(12px); }
+.btn.go { color: #fff; background: linear-gradient(135deg, #8E7BFF, #A35BFF); box-shadow: inset 0 1px 0 rgba(255,255,255,.45), inset 0 -1px 0 rgba(0,0,0,.2), 0 14px 40px -10px rgba(124,108,255,.85); }
+.btn.go:hover { box-shadow: inset 0 1px 0 rgba(255,255,255,.5), 0 18px 50px -8px rgba(124,108,255,1); filter: brightness(1.06); }
+.seg .knob { background: linear-gradient(135deg, #8E7BFF, #A35BFF); }
+.seg button[aria-pressed="true"] { color: #fff; }
+.nav.scrolled { background: rgba(8,9,22,.55); backdrop-filter: blur(22px) saturate(160%); -webkit-backdrop-filter: blur(22px) saturate(160%); border-bottom-color: rgba(255,255,255,.08); }
+.label { color: var(--v1); }
+
+/* hero: centred words, then the app itself, floating */
+.hero { text-align: center; padding-top: clamp(48px, 7vw, 92px); }
+.hero .pill { -webkit-backdrop-filter: blur(12px); backdrop-filter: blur(12px); background: rgba(255,255,255,.06); }
+.hero h1 { font-size: clamp(46px, 7.2vw, 104px); line-height: .92; }
+.hero .lead { margin: 26px auto 0; max-width: 40em; }
+.hero .cta, .hero .chips { justify-content: center; }
+.hero .chips span { background: rgba(255,255,255,.04); }
+.stage { position: relative; margin: clamp(48px, 6vw, 80px) auto 0; max-width: 1180px; perspective: 2200px; }
+.app { position: relative; border-radius: 18px; padding: 1px; transform: rotateX(var(--rx, 14deg)) scale(var(--sc, .96)); transform-origin: 50% 0; transition: transform 1.2s var(--ease);
+  background: linear-gradient(160deg, rgba(255,255,255,.45), rgba(255,255,255,.08) 25%, rgba(255,255,255,.05) 70%, rgba(111,227,245,.35));
+  box-shadow: 0 100px 160px -60px rgba(0,0,0,.95), 0 60px 160px -60px rgba(124,108,255,.8); }
+.app.flat { --rx: 0deg; --sc: 1; }
+.app .in { border-radius: 17px; overflow: hidden; aspect-ratio: 1280 / 800; background: #080916; }
+.app img { width: 100%; height: 100%; object-fit: cover; object-position: top; }
+.app .sheen { position: absolute; inset: 1px; border-radius: 17px; pointer-events: none; background: linear-gradient(115deg, rgba(255,255,255,.12), transparent 28%, transparent 70%, rgba(255,255,255,.05)); mix-blend-mode: screen; }
+.reflect { position: absolute; left: 6%; right: 6%; top: 100%; height: 120px; margin-top: 18px; border-radius: 50%; background: radial-gradient(closest-side, rgba(124,108,255,.35), transparent); filter: blur(30px); z-index: -1; }
+.float { position: absolute; display: flex; align-items: center; gap: 14px; padding: 14px 18px 14px 14px; border-radius: 20px; text-align: left; font-size: 14.5px; z-index: 2;
+  background: linear-gradient(170deg, rgba(40,40,70,.62), rgba(20,20,40,.55)); -webkit-backdrop-filter: blur(24px) saturate(170%); backdrop-filter: blur(24px) saturate(170%);
+  box-shadow: inset 0 1px 0 rgba(255,255,255,.28), inset 0 0 0 1px rgba(255,255,255,.12), 0 30px 60px -20px rgba(0,0,0,.8); animation: bob 7s ease-in-out infinite; }
+.float b { display: block; font-weight: 650; font-size: 15px; }
+.float span { color: var(--dim); font-size: 13px; }
+.float .fi { width: 40px; height: 40px; border-radius: 12px; display: grid; place-items: center; flex: none; color: #fff; box-shadow: inset 0 1px 0 rgba(255,255,255,.35); }
+.float .fi svg { width: 20px; height: 20px; }
+.f1 { left: -3%; top: 26%; } .f2 { right: -4%; top: 12%; animation-delay: -2.5s; } .f3 { right: 2%; bottom: 14%; animation-delay: -4.5s; }
+@keyframes bob { 50% { transform: translateY(-10px); } }
+@media (max-width: 900px) { .float { display: none; } .app { --rx: 0deg; --sc: 1; } }
+.stats { border: 0; gap: 14px; }
+.stat { padding: 24px !important; border-left: 0 !important; border-top: 0 !important; }
+
+/* gear */
+.gear { margin-top: clamp(36px, 5vw, 56px); display: grid; grid-template-columns: minmax(0, 1.45fr) minmax(0, .95fr); gap: 18px; align-items: start; }
+@media (max-width: 1000px) { .gear { grid-template-columns: 1fr; } }
+.shotcard { padding: 10px; }
+.shotcard .in { border-radius: 14px; overflow: hidden; aspect-ratio: 1280 / 800; }
+.shotcard img { width: 100%; height: 100%; object-fit: cover; object-position: top left; }
+
+/* film */
+.film { position: relative; margin-top: clamp(34px, 5vw, 56px); border-radius: 26px; padding: 1px; background: linear-gradient(160deg, rgba(255,255,255,.5), rgba(255,255,255,.12) 12%, rgba(255,255,255,.04) 50%, rgba(255,255,255,.18)); box-shadow: 0 60px 140px -40px rgba(0,0,0,.9), 0 0 160px -40px rgba(124,108,255,.75); }
+.film .in { position: relative; border-radius: 25px; overflow: hidden; aspect-ratio: 16 / 9; background: #080916; }
+.film video { display: block; width: 100%; height: 100%; object-fit: cover; }
+.film .play { position: absolute; inset: 0; display: grid; place-items: center; border: 0; padding: 0; cursor: pointer; background: radial-gradient(60% 60% at 50% 50%, rgba(8,9,22,0), rgba(8,9,22,.35)); transition: opacity .5s var(--ease); }
+.film .play span { display: grid; place-items: center; width: clamp(76px, 9vw, 108px); height: clamp(76px, 9vw, 108px); border-radius: 50%; color: #fff;
+  background: linear-gradient(165deg, rgba(255,255,255,.28), rgba(255,255,255,.08)); backdrop-filter: blur(20px) saturate(160%); -webkit-backdrop-filter: blur(20px) saturate(160%);
+  box-shadow: inset 0 1px 0 rgba(255,255,255,.55), inset 0 0 0 1px rgba(255,255,255,.2), 0 24px 60px -16px rgba(0,0,0,.8), 0 0 60px -10px rgba(142,123,255,.9); transition: transform .4s var(--ease); }
+.film .play:hover span { transform: scale(1.07); }
+.film .play svg { width: 34%; height: 34%; margin-left: 6%; }
+.film.on .play { opacity: 0; pointer-events: none; }
+.film .len { position: absolute; left: 18px; bottom: 16px; padding: 6px 12px; border-radius: 10px; font-size: 13.5px; font-weight: 600; color: #E9E7FF; background: rgba(10,10,22,.55); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); box-shadow: inset 0 0 0 1px rgba(255,255,255,.14); transition: opacity .4s; }
+.film.on .len { opacity: 0; }
 </style>
 <script>document.documentElement.classList.add("js");</script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
+<div class="sky" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
 <div class="grain" aria-hidden="true"></div>
 
 <header class="nav" id="nav">
@@ -470,6 +573,7 @@ footer a:hover { color: var(--text); }
       <a href="#tour">The app</a>
       <a href="#clips">Clips</a>
       <a href="#performance">Performance</a>
+      <a href="#gear">Mouse</a>
       <a href="#toolkit">Toolkit</a>
       <a href="#trust">Safety</a>
       <a href="#new">What's new</a>
@@ -484,46 +588,55 @@ footer a:hover { color: var(--text); }
 
 <main id="main">
 <section class="hero">
-  <div class="aurora" aria-hidden="true"><i></i><i></i><i></i></div>
   <div class="wrap">
-    <div class="top">
-      <div>
-        <a class="pill" href="#new"><span class="dot"></span><span><b class="vtag">New</b> · Clips stay in sync to the frame</span></a>
-        <h1><span class="line"><span>Clip every play.</span></span><span class="line"><span class="prism">Keep every frame.</span></span></h1>
-        <p class="lead">Vanta records instant replay on your graphics card's video chip, so your game doesn't pay for it. One key saves the play; one click shares it as a link that plays right in Discord. Then it finds what's slowing your PC, with tweaks you can measure and undo.</p>
-        <div class="cta">
-          <a class="btn go dl" href="https://github.com/haisakie/pulse/releases/latest/download/Vanta.exe" data-goatcounter-click="download-hero">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 20h14"/></svg>
-            Download for Windows
-          </a>
-          <a class="btn" href="#clips">See the clips</a>
-        </div>
-        <div class="chips">
-          <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Free, no ads</span>
-          <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>No account</span>
-          <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>No watermark</span>
-          <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Open source</span>
-        </div>
-        <p class="ver">Free and open source. Windows 10 and 11, 64-bit.</p>
-      </div>
+    <a class="pill" href="#gear"><span class="dot"></span><span><b class="vtag">New</b> · Mouse profiles, and a new glass look</span></a>
+    <h1><span class="line"><span>Clip every play.</span></span><span class="line"><span class="prism">Keep every frame.</span></span></h1>
+    <p class="lead">Vanta records instant replay on your graphics card's video chip, so your game doesn't pay for it. One key saves the play, one click shares it as a link that plays right in Discord. Then it finds what's slowing your PC and adding delay, with fixes you can measure and undo.</p>
+    <div class="cta">
+      <a class="btn go dl" href="https://github.com/haisakie/pulse/releases/latest/download/Vanta.exe" data-goatcounter-click="download-hero">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 20h14"/></svg>
+        Download for Windows
+      </a>
+      <a class="btn" href="#film"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.8v14.4a1 1 0 0 0 1.5.86l11.7-7.2a1 1 0 0 0 0-1.72L8.5 3.94A1 1 0 0 0 7 4.8z"/></svg>Watch the video</a>
+    </div>
+    <div class="chips">
+      <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Free, no ads</span>
+      <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>No account</span>
+      <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>No watermark</span>
+      <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Open source</span>
+    </div>
+    <p class="ver">Free and open source. Windows 10 and 11, 64-bit.</p>
 
-      <div class="rb" id="rb" aria-label="Animation: Vanta's instant replay keeps the last 30 seconds; pressing F8 saves them as a clip and copies a link.">
-        <div class="rb-head"><span class="dot"></span><b>Instant replay</b><span>· keeping the last 30 s</span><span class="sp"></span><span class="key" id="rbKey">F8</span></div>
-        <div class="rb-lane">
-          <svg id="rbSvg" viewBox="0 0 600 150" preserveAspectRatio="none" aria-hidden="true"></svg>
-          <div class="rb-win" id="rbWin"><span>the clip</span></div>
-          <span class="rb-now">now</span>
-        </div>
-        <div class="rb-scale"><span>−60 s</span><span>−30 s</span><span>now</span></div>
-        <div class="rb-saved" id="rbSaved" aria-live="off"></div>
-      </div>
+    <div class="stage">
+      <div class="float f1"><span class="fi" style="background:linear-gradient(135deg,#FF6B8A,#FF4D6D)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h11v10H4zM15 10.5 20 8v8l-5-2.5"/></svg></span><div><b>Clip saved · Ace on Ascent</b><span>Link copied. Paste it in Discord.</span></div></div>
+      <div class="float f2"><span class="fi" style="background:linear-gradient(135deg,#8E7BFF,#A35BFF)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3C8.1 3 6 5.6 6 9v6c0 3.4 2.6 6 6 6s6-2.6 6-6V9c0-3.4-2.1-6-6-6zM12 3v6.5M6 9.5h12"/></svg></span><div><b>Mouse profile: VALORANT · Aim</b><span>800 DPI · 4K Hz, switched for you</span></div></div>
+      <div class="float f3"><span class="fi" style="background:linear-gradient(135deg,#3DDC97,#16B3C6)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span><div><b>Fixed: mouse acceleration</b><span>Lag check: 11 of 12 pass</span></div></div>
+      <div class="app" id="app"><div class="in"><img src="img/shots/home.webp" width="2560" height="1600" alt="Vanta's Home page: your last game's frame rate, a lag check, recent clips and your PC right now." fetchpriority="high"></div><div class="sheen"></div></div>
+      <div class="reflect"></div>
     </div>
 
     <div class="stats">
       <div class="stat rv"><b><span data-count="144">144</span><small>FPS</small></b><span>clips at up to 144 frames a second and 120 Mb/s</span></div>
       <div class="stat rv" style="--d:.08s"><b><span data-count="5">5</span><small>min</small></b><span>of instant replay behind one key, kept on your drive, not in memory</span></div>
       <div class="stat rv" style="--d:.16s"><b><span data-count="0">0</span><small>frames</small></b><span>taken from your game: the video chip does the recording</span></div>
-      <div class="stat rv" style="--d:.24s"><b><span data-count="1">1</span><small>click</small></b><span>to undo every tweak, back to exactly how your PC was</span></div>
+      <div class="stat rv" style="--d:.24s"><b><span data-count="1">1</span><small>click</small></b><span>to undo every change, back to exactly how your PC was</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="ch" id="film">
+  <div class="wrap">
+    <div class="shead">
+      <p class="label rv">Watch</p>
+      <h2 class="rv">Vanta in 40 seconds.</h2>
+      <p class="lead rv">Real clips, the real app. Sound on.</p>
+    </div>
+    <div class="film rv" id="filmBox">
+      <div class="in">
+        <video id="filmVid" src="media/vanta-ad.mp4" poster="media/vanta-ad-poster.webp" preload="none" playsinline controls width="1920" height="1080" aria-label="Vanta in 40 seconds: saving a clip, the clips library and editor, Home, input lag fixes, debloat and everything else that's built in."></video>
+        <button class="play" id="filmPlay" type="button" aria-label="Play the video" data-goatcounter-click="film-play"><span><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.8v14.4a1 1 0 0 0 1.5.86l11.7-7.2a1 1 0 0 0 0-1.72L8.5 3.94A1 1 0 0 0 7 4.8z"/></svg></span></button>
+        <span class="len" aria-hidden="true">0:40</span>
+      </div>
     </div>
   </div>
 </section>
@@ -533,27 +646,29 @@ footer a:hover { color: var(--text); }
     <div class="shead">
       <p class="label rv">The app</p>
       <h2 class="rv">One app for the plays and the frames.</h2>
-      <p class="lead rv">Clips, a checkup, tweaks and an honest before-and-after, in one window that stays out of your game's way.</p>
+      <p class="lead rv">Clips, a checkup, an input-lag fixer, your mouse and an honest before-and-after, in one glass window that stays out of your game's way.</p>
     </div>
     <div class="tour" id="tourBox">
       <div class="tabs" role="tablist" aria-label="Screens">
-        <button class="tab" role="tab" aria-selected="true" data-i="0">Clips<small>Your library</small><i class="bar"></i></button>
-        <button class="tab" role="tab" aria-selected="false" data-i="1">Clip editor<small>Name, trim, share</small><i class="bar"></i></button>
-        <button class="tab" role="tab" aria-selected="false" data-i="2">Diagnose<small>One-minute checkup</small><i class="bar"></i></button>
-        <button class="tab" role="tab" aria-selected="false" data-i="3">Measure<small>Proof, not placebo</small><i class="bar"></i></button>
-        <button class="tab" role="tab" aria-selected="false" data-i="4">Debloat<small>Space back, safely</small><i class="bar"></i></button>
+        <button class="tab" role="tab" aria-selected="true" data-i="0">Home<small>Your last game</small><i class="bar"></i></button>
+        <button class="tab" role="tab" aria-selected="false" data-i="1">Clips<small>Your library</small><i class="bar"></i></button>
+        <button class="tab" role="tab" aria-selected="false" data-i="2">Clip editor<small>Name, trim, share</small><i class="bar"></i></button>
+        <button class="tab" role="tab" aria-selected="false" data-i="3">Input lag<small>Find the delay</small><i class="bar"></i></button>
+        <button class="tab" role="tab" aria-selected="false" data-i="4">Mouse<small>Profiles and binds</small><i class="bar"></i></button>
+        <button class="tab" role="tab" aria-selected="false" data-i="5">Health<small>Your PC, live</small><i class="bar"></i></button>
       </div>
       <div class="device rv" id="device">
         <div class="in">
-          <img class="on" src="img/shots/clips.webp" width="1280" height="800" alt="Vanta's Clips page: the replay status, your saved clips by game, auto clips and match recaps." fetchpriority="high">
-          <img src="img/shots/editor.webp" width="1280" height="800" alt="The clip editor: a big clip title box, the player, the trim timeline, and Share link and Discord copy buttons." loading="lazy">
-          <img src="img/shots/diagnose.webp" width="1280" height="800" alt="Diagnose: a one-minute checkup with live CPU and memory and next steps." loading="lazy">
-          <img src="img/shots/measure.webp" width="1280" height="800" alt="Measure: choose a tweak, start your game, and Vanta runs it off and on to see if it helps." loading="lazy">
-          <img src="img/shots/debloat.webp" width="1280" height="800" alt="Debloat: space ready to free on the C: drive, a free-up-to-a-goal tool and a quick clean list." loading="lazy">
+          <img class="on" src="img/shots/home.webp" width="2560" height="1600" alt="Home: your last game's frame rate, the lag check, recent clips and your PC right now." loading="lazy">
+          <img src="img/shots/clips.webp" width="2560" height="1600" alt="Clips: the replay status, your saved clips by game, auto clips and match recaps." loading="lazy">
+          <img src="img/shots/editor.webp" width="2560" height="1600" alt="The clip editor: a big title box, the player with your keys, the trim timeline and the share buttons." loading="lazy">
+          <img src="img/shots/lag.webp" width="2560" height="1600" alt="Input lag: the settings that add delay on this PC, each with a Fix button." loading="lazy">
+          <img src="img/shots/mouse.webp" width="2560" height="1600" alt="Mouse: the connected mouse and its profiles, each with its own DPI, polling rate and games." loading="lazy">
+          <img src="img/shots/health.webp" width="2560" height="1600" alt="Health: processor, graphics, memory, storage and network, live." loading="lazy">
         </div>
         <div class="glare" aria-hidden="true"></div>
       </div>
-      <p class="tcap" id="tcap"><b>Clips</b><span>Your replay keeps running in the background. Every saved play lands here, sorted by game, with auto clips and match recaps.</span></p>
+      <p class="tcap" id="tcap"><b>Home</b><span>How your last game really ran, what still adds lag, your newest clips and your PC right now.</span></p>
     </div>
   </div>
 </section>
@@ -608,7 +723,7 @@ footer a:hover { color: var(--text); }
         <h3><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="3" fill="currentColor"/></svg></span>Recording</h3>
         <ul>
           <li><b>On the video chip, not your game</b>NVENC, AMF or Quick Sync does the work, so the part running your game keeps its frames. The replay waits on your drive, so it hardly touches memory.</li>
-          <li><b>Up to 144 FPS and 120 Mb/s</b>H.264, HEVC or AV1, at your screen's own size. Stretched resolutions like 1920×1440 stay stretched, the way you play.</li>
+          <li><b>Up to 144 FPS and 120 Mb/s</b>H.264, HEVC or AV1, at your screen's own size.</li>
           <li><b>Every sound on its own track</b>Game, microphone and each app (Discord, Spotify) recorded separately, so you can mute any of them later.</li>
           <li><b>Your inputs, in sync</b>Keys, mouse and controller drawn on the clip, timed to the frame they happened, from the moment the picture was captured.</li>
           <li><b>Plays mark themselves</b>VALORANT kills and deaths land on the timeline. Aces and multi-kills in Counter-Strike 2, League of Legends and Dota 2 save on their own.</li>
@@ -618,7 +733,7 @@ footer a:hover { color: var(--text); }
         <h3><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12v7a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-7"/><path d="M12 3v12m0-12-4 4m4-4 4 4"/></svg></span>Sharing</h3>
         <ul>
           <li><b>Links that play in Discord</b>A short link like vanta…/clips/3k-on-haven, copied when you press Share. It keeps the clip's own frame rate and stays up for 7 days. Go by your name or stay anonymous.</li>
-          <li><b>Discord copies that fill the screen</b>Under 10 MB at 1080p, made on your graphics card in seconds. Paste it with Ctrl+V. Stretched clips come out 16:9, not boxed in.</li>
+          <li><b>Discord copies that fill the screen</b>Under 10 MB at 1080p, made on your graphics card in seconds. Paste it with Ctrl+V.</li>
           <li><b>Name it like you'd say it</b>A big title box on every clip. Trim the start and end, or save a vertical, slow-motion or GIF version.</li>
           <li><b>After a VALORANT match</b>A five-second summary of how it went, with that match's clips one click away.</li>
           <li><b>Bring your old clips</b>Import from Medal, NVIDIA, Xbox Game Bar, Outplayed, SteelSeries Moments or any folder.</li>
@@ -668,8 +783,8 @@ footer a:hover { color: var(--text); }
     </div>
 
     <div class="flow">
-      <div class="panel step rv"><span class="n">STEP 1</span><h3>Diagnose</h3><p>A one-minute checkup for the mistakes worth the most frames, sorted by what each one costs you, with steps for your exact hardware.</p><div class="shot"><img src="img/shots/diagnose.webp" alt="" loading="lazy"></div></div>
-      <div class="panel step rv" style="--d:.08s"><span class="n">STEP 2</span><h3>Tweak</h3><p>Dozens of tweaks, each saying what it changes and what to expect. Only the ones that fit your PC show up, and every one comes back off in a click.</p><div class="shot"><img src="img/shots/measure.webp" alt="" loading="lazy" style="object-position:22% 30%;transform-origin:22% 30%"></div></div>
+      <div class="panel step rv"><span class="n">STEP 1</span><h3>Diagnose</h3><p>A one-minute checkup for the mistakes worth the most frames, sorted by what each one costs you, with steps for your exact hardware.</p><div class="shot"><img src="img/shots/lag.webp" alt="" loading="lazy"></div></div>
+      <div class="panel step rv" style="--d:.08s"><span class="n">STEP 2</span><h3>Tweak</h3><p>Dozens of tweaks, each saying what it changes and what to expect. Only the ones that fit your PC show up, and every one comes back off in a click.</p><div class="shot"><img src="img/shots/games.webp" alt="" loading="lazy"></div></div>
       <div class="panel step rv" style="--d:.16s"><span class="n">STEP 3</span><h3>Measure</h3><p>Tweak off and on in alternating runs of your own game, after a warm-up, so heat and background tasks hit both sides equally.</p><div class="shot runs" aria-hidden="true"><svg viewBox="0 0 320 180" id="runs"></svg></div></div>
     </div>
 
@@ -677,6 +792,28 @@ footer a:hover { color: var(--text); }
       <div class="panel vd rv" style="--c:var(--ok)"><b><i></i>Helped</b><p>Faster by more than this PC's normal ups and downs. Keep it.</p></div>
       <div class="panel vd rv" style="--c:var(--v1);--d:.08s"><b><i></i>No measurable change</b><p>Inside the normal variation, so Vanta suggests undoing it. No placebo.</p></div>
       <div class="panel vd rv" style="--c:var(--rec);--d:.16s"><b><i></i>Hurt</b><p>Slower on your PC. Undo it in one click, back to the exact old value.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="ch" id="gear">
+  <div class="wrap">
+    <div class="shead">
+      <p class="label rv">Mouse and input</p>
+      <h2 class="rv">Your mouse, without its app.</h2>
+      <p class="lead rv">DPI, polling rate, sensor settings and buttons for mice from Razer, Logitech, SteelSeries and more, with profiles that switch when your game starts. And a check for every setting that quietly adds delay.</p>
+    </div>
+    <div class="gear">
+      <div class="panel shotcard rv"><div class="in"><img src="img/shots/mouse.webp" width="2560" height="1600" alt="Vanta's Mouse page: a connected wireless mouse and four profiles, one linked to VALORANT." loading="lazy"></div></div>
+      <div class="panel flist rv" style="--d:.08s">
+        <h3><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3C8.1 3 6 5.6 6 9v6c0 3.4 2.6 6 6 6s6-2.6 6-6V9c0-3.4-2.1-6-6-6zM12 3v6.5M6 9.5h12"/></svg></span>Profiles that follow you</h3>
+        <ul>
+          <li><b>One per way you play</b>Each profile keeps its DPI stages, polling rate, lift-off, debounce, motion sync and button jobs. Duplicate one, rename it, or copy it to a friend.</li>
+          <li><b>Switched by your game</b>Link VALORANT to your aim profile and it goes on when the match starts, then your desktop profile comes back.</li>
+          <li><b>Binds that stay on the mouse</b>On Logitech mice, binds are written into the mouse's own memory: DPI shift, G-Shift, keys and media, working in every game and on any PC.</li>
+          <li><b>Input lag, found and fixed</b>Mouse acceleration, Game Bar recording, NVIDIA low latency for games without Reflex and more, each one explained and undoable.</li>
+        </ul>
+      </div>
     </div>
   </div>
 </section>
@@ -694,7 +831,7 @@ footer a:hover { color: var(--text); }
       <article class="tile rv" style="--d:.1s"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M9 7V4h6v3M6 7l1 13h10l1-13"/></svg></div><h3>Debloat and startup</h3><p>Preinstalled apps, update leftovers and slow startup apps, each explained, with what Windows needs kept.</p></article>
       <article class="tile rv"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="7"/><path d="M12 2v5m0 10v5M2 12h5m10 0h5"/></svg></div><h3>Crosshair overlay</h3><p>Your crosshair over any game. Paste a VALORANT code to use the same one everywhere.</p></article>
       <article class="tile rv" style="--d:.05s"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="4"/><path d="M12 12h.01"/></svg></div><h3>Aim and reaction</h3><p>A coach that reads your mouse in KovaaK's, Aim Lab progress, and reaction drills built like real peeks.</p></article>
-      <article class="tile rv" style="--d:.1s"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="3" width="10" height="18" rx="5"/><path d="M12 7v3"/></svg></div><h3>Mouse and macros</h3><p>DPI and sensitivity across games, plus macros and Logitech scripts, paused while an anti-cheat runs.</p></article>
+      <article class="tile rv" style="--d:.1s"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="3" width="10" height="18" rx="5"/><path d="M12 7v3"/></svg></div><h3>Mouse and macros</h3><p>Profiles, binds and sensitivity matched across games, plus macros that pause while an anti-cheat runs.</p></article>
       <article class="tile rv" style="--d:.15s"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 13a7 7 0 0 1 14 0"/><path d="m12 13 4-4"/><circle cx="12" cy="13" r="1.5"/><path d="M4 18h16"/></svg></div><h3>Speed test and ping</h3><p>Ping, jitter and packet loss, so you know if it's your PC or your connection.</p></article>
       <article class="tile rv"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16v10H4zM9 20h6M12 16v4"/></svg></div><h3>Roblox launcher</h3><p>A higher FPS cap, allowed performance flags and your own font, kept through Roblox updates.</p></article>
       <article class="tile rv" style="--d:.05s"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19V5m0 14h16M8 15l3-4 3 2 5-6"/></svg></div><h3>Weekly report</h3><p>Hours played, frame rates per game, and whether a driver or Windows update changed them.</p></article>
@@ -717,7 +854,7 @@ footer a:hover { color: var(--text); }
         <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 4.5 6v5.5c0 4.6 3.2 8.4 7.5 9.5 4.3-1.1 7.5-4.9 7.5-9.5V6L12 3Z"/><path d="m8.8 12.2 2.3 2.3 4.2-4.6"/></svg>Never reads, writes or injects into running games</li>
         <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 4.5 6v5.5c0 4.6 3.2 8.4 7.5 9.5 4.3-1.1 7.5-4.9 7.5-9.5V6L12 3Z"/><path d="m8.8 12.2 2.3 2.3 4.2-4.6"/></svg>Nothing leaves your PC unless you press Share</li>
         <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 4.5 6v5.5c0 4.6 3.2 8.4 7.5 9.5 4.3-1.1 7.5-4.9 7.5-9.5V6L12 3Z"/><path d="m8.8 12.2 2.3 2.3 4.2-4.6"/></svg>Never turns off your antivirus or adds exclusions</li>
-        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 4.5 6v5.5c0 4.6 3.2 8.4 7.5 9.5 4.3-1.1 7.5-4.9 7.5-9.5V6L12 3Z"/><path d="m8.8 12.2 2.3 2.3 4.2-4.6"/></svg>Only deletes what you approve; your own files go to the Recycle Bin</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 4.5 6v5.5c0 4.6 3.2 8.4 7.5 9.5 4.3-1.1 7.5-4.9 7.5-9.5V6L12 3Z"/><path d="m8.8 12.2 2.3 2.3 4.2-4.6"/></svg>Only deletes what you approve, and you pick what to keep</li>
         <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 4.5 6v5.5c0 4.6 3.2 8.4 7.5 9.5 4.3-1.1 7.5-4.9 7.5-9.5V6L12 3Z"/><path d="m8.8 12.2 2.3 2.3 4.2-4.6"/></svg>Never changes BIOS settings: it shows you how, and you decide</li>
       </ul>
       <div class="panel verify rv" style="--d:.08s">
@@ -752,11 +889,11 @@ footer a:hover { color: var(--text); }
       </div>
       <div class="panel log rv" style="--d:.08s">
         <ol>
-          <li><span class="v">0.7.1</span><h4>A quieter, clearer Vanta</h4><p>Sound boost is gone, and apps it rerouted are put back automatically. The share buttons now say honestly that copies look slightly below the original.</p></li>
-          <li><span class="v">0.7.0</span><h4>Fast Discord copies, lossless-looking links</h4><p>Discord copies are made on your graphics card in seconds. Links keep the clip's own frame rate and look the same in Discord's player. The Clips page no longer stutters.</p></li>
-          <li><span class="v">0.6.9</span><h4>Stretched clips fill the screen</h4><p>A 1920×1440 clip shares as a true 16:9 picture instead of a box. Real time-left estimates while copies are made.</p></li>
-          <li><span class="v">0.6.6</span><h4>In sync, to the frame</h4><p>The input overlay and VALORANT kill markers are timed from the moment each frame was captured. Full screen remembers your place.</p></li>
-          <li><span class="v">0.6.4</span><h4>Clip titles and short links</h4><p>A big title box on every clip, and links named after the play, like /clips/3k-on-haven.</p></li>
+          <li><span class="v">0.9.9</span><h4>The glass look, sharper</h4><p>Violet glass and drifting colour light, now with a sheen across every panel, edges that catch the light and a fine grain.</p></li>
+          <li><span class="v">0.9.8</span><h4>Mouse profiles and less input lag</h4><p>Profiles like your mouse's own app, binds stored on Logitech mice, NVIDIA low latency set per game, an X3D check, and a live Health page.</p></li>
+          <li><span class="v">0.9.6</span><h4>Themes and a VALORANT Stats page</h4><p>Midnight, Ocean, Sunset, Emerald, Crimson or Graphite, switched instantly. Your own matches, agents and maps in one place.</p></li>
+          <li><span class="v">0.9.5</span><h4>Lighter on memory</h4><p>Heavy pages let go of memory as soon as you leave them, so Vanta stays small while you play.</p></li>
+          <li><span class="v">0.9.4</span><h4>A fuller Home</h4><p>Your week of play, your PC right now and quick tools, under your newest clips.</p></li>
         </ol>
       </div>
     </div>
@@ -904,96 +1041,16 @@ $$("[data-copy]").forEach(b => b.addEventListener("click", async () => {
   try { await navigator.clipboard.writeText($("#" + b.dataset.copy).textContent); b.textContent = "Copied"; setTimeout(() => b.textContent = "Copy", 1600); } catch (e) {}
 }));
 
-/* ---------- hero: the replay buffer ---------- */
-(() => {
-  const box = $("#rb"), svg = $("#rbSvg"), win = $("#rbWin"), key = $("#rbKey"), saved = $("#rbSaved");
-  const W = 600, H = 150, N = 160, r = rng(7);
-  // a frame-time line that keeps arriving from the right: mostly calm, now and then a burst of action
-  const pts = [];
-  let burst = 0;
-  const next = () => {
-    if (burst <= 0 && r() < .035) burst = 10 + (r() * 14 | 0);
-    const busy = burst > 0 ? 1 : 0; burst--;
-    return 92 - busy * (24 + r() * 44) + (r() - .5) * 10;
-  };
-  for (let i = 0; i < N; i++) pts.push(next());
-  let h = `<g class="ticks">`;
-  for (let x = 0; x <= W; x += 50) h += `<line x1="${x}" x2="${x}" y1="0" y2="${H}"/>`;
-  h += `</g><defs><linearGradient id="rbg" x1="0" x2="1"><stop offset="0" stop-color="#6D6BFF" stop-opacity=".15"/><stop offset=".54" stop-color="#8B5CF6" stop-opacity=".5"/><stop offset="1" stop-color="#C4B5FD"/></linearGradient><linearGradient id="rba" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#8B5CF6" stop-opacity=".28"/><stop offset="1" stop-color="#8B5CF6" stop-opacity="0"/></linearGradient></defs>`;
-  h += `<path id="rbA" fill="url(#rba)"/><path id="rbL" fill="none" stroke="url(#rbg)" stroke-width="2.2" stroke-linejoin="round"/>`;
-  svg.innerHTML = h;
-  const L = $("#rbL"), A = $("#rbA");
-  const dx = W / (N - 4);
-  let off = 0, last = 0;
-  const draw = () => {
-    let d = "";
-    for (let i = 0; i < N; i++) d += (i ? "L" : "M") + (i * dx - off).toFixed(1) + " " + pts[i].toFixed(1);
-    L.setAttribute("d", d);
-    A.setAttribute("d", d + `L${((N - 1) * dx - off).toFixed(1)} ${H}L${-off} ${H}Z`);
-  };
-  whileVisible(box, t => {
-    const dt = Math.min(50, t - (last || t)); last = t;
-    off += dt * .05;
-    while (off >= dx) { off -= dx; pts.shift(); pts.push(next()); }
-    draw();
-  });
-  draw();
-
-  // pressing F8 saves the clip: the window flashes, a card drops into the list and its link gets copied
-  const plays = [
-    ["3K on Haven", "VALORANT", "3K", "linear-gradient(135deg,#3B1C7A,#0E2A4F)"],
-    ["Clutch 1v3", "Counter-Strike 2", "ACE", "linear-gradient(135deg,#1C2F6B,#3A145A)"],
-    ["Pentakill", "League of Legends", "5K", "linear-gradient(135deg,#40205E,#11334D)"],
-    ["Flick to win", "Fortnite", "", "linear-gradient(135deg,#1F225E,#4B1D5E)"],
-  ];
-  let n = 0;
-  const card = p => {
-    const el = document.createElement("div");
-    el.className = "clipcard new";
-    el.innerHTML = `<div class="thumb" style="--g:${p[3]}"><em>0:30</em></div><div><h4>${p[0]}${p[2] ? `<span class="tagk">${p[2]}</span>` : ""}</h4><p>${p[1]} · 1440p · 144 FPS</p></div><span class="linkok"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m5 10.5 3.2 3.2L15 7"/></svg>Link copied</span>`;
-    return el;
-  };
-  const save = () => {
-    key.classList.add("down"); setTimeout(() => key.classList.remove("down"), 180);
-    win.classList.remove("flash"); void win.offsetWidth; win.classList.add("flash");
-    setTimeout(() => win.classList.remove("flash"), 900);
-    const el = card(plays[n++ % plays.length]);
-    saved.prepend(el);
-    setTimeout(() => el.querySelector(".linkok").classList.add("show"), 900);
-    setTimeout(() => el.classList.remove("new"), 2600);
-    const all = $$(".clipcard", saved);
-    all.slice(3).forEach(x => { x.classList.add("out"); setTimeout(() => x.remove(), 500); });
-  };
-  // two already saved, so the list never starts empty
-  [plays[3], plays[2]].forEach(p => { const el = card(p); el.classList.remove("new"); el.querySelector(".linkok").classList.add("show"); saved.append(el); });
-  n = 0;
-  if (REDUCED) save();
-  else {
-    let timer = 0;
-    const loop = () => { if (!document.hidden) save(); timer = setTimeout(loop, 4200); };
-    new IntersectionObserver(es => { clearTimeout(timer); if (es[0].isIntersecting) timer = setTimeout(loop, 1400); }).observe(box);
-  }
-  key.style.cursor = "pointer"; key.title = "Press it";
-  key.addEventListener("click", save);
-  // a slight tilt that follows the mouse
-  if (!REDUCED && matchMedia("(pointer:fine)").matches) {
-    addEventListener("mousemove", e => {
-      const x = e.clientX / innerWidth - .5, y = e.clientY / innerHeight - .5;
-      box.style.setProperty("--ry", (-7 + x * 6).toFixed(2) + "deg");
-      box.style.setProperty("--rx", (3 - y * 4).toFixed(2) + "deg");
-    }, { passive: true });
-  }
-})();
-
 /* ---------- the app tour ---------- */
 (() => {
   const box = $("#tourBox"), tabs = $$(".tab", box), imgs = $$("#device img"), cap = $("#tcap"), dev = $("#device");
   const caps = [
+    ["Home", "How your last game really ran, what still adds lag, your newest clips and your PC right now."],
     ["Clips", "Your replay keeps running in the background. Every saved play lands here, sorted by game, with auto clips and match recaps."],
-    ["Clip editor", "A big title box, the kills marked on the timeline, trim handles, and Share link or Discord copy one click away."],
-    ["Diagnose", "A one-minute checkup for the setup mistakes that cost the most frames, with next steps for your exact PC."],
-    ["Measure", "Pick a tweak and start your game. Vanta runs it off and on in turns and tells you if it really helped."],
-    ["Debloat", "See where your space went and get it back. Your own files only ever go to the Recycle Bin."],
+    ["Clip editor", "A big title box, your keys drawn in sync, trim handles, and Share link or Discord copy one click away."],
+    ["Input lag", "The settings that really add delay or stutter on your PC, each explained, fixed in a click and undoable."],
+    ["Mouse", "Replace your mouse's own app: DPI, polling rate and sensor settings, binds, and profiles that switch with your game."],
+    ["Health", "Processor, graphics, memory, storage and network, live, plus what Vanta itself uses."],
   ];
   let i = 0, timer = 0;
   const DUR = 6500;
@@ -1207,9 +1264,21 @@ $$("[data-copy]").forEach(b => b.addEventListener("click", async () => {
   svg.innerHTML = h;
 })();
 
+/* ---------- hero: the app window settles flat as you scroll to it ---------- */
+(() => {
+  const app = $("#app"); if (!app || REDUCED) { app && app.classList.add("flat"); return; }
+  const f = () => { const p = Math.min(1, Math.max(0, scrollY / (innerHeight * .55))); app.style.setProperty("--rx", (14 * (1 - p)).toFixed(2) + "deg"); app.style.setProperty("--sc", (.96 + .04 * p).toFixed(3)); };
+  app.style.transition = "none"; addEventListener("scroll", f, { passive: true }); f();
+})();
+
 /* ---------- honesty meters and the toolkit spotlight ---------- */
 $$(".q").forEach(q => { if (!io) q.classList.add("in"); });
 $$(".tile").forEach(t => t.addEventListener("pointermove", e => { const r = t.getBoundingClientRect(); t.style.setProperty("--mx", (e.clientX - r.left) + "px"); t.style.setProperty("--my", (e.clientY - r.top) + "px"); }));
+</script>
+<script>
+(()=>{const box=document.getElementById('filmBox'),v=document.getElementById('filmVid'),b=document.getElementById('filmPlay');if(!v)return;
+v.controls=false;b.addEventListener('click',()=>{box.classList.add('on');v.controls=true;v.play().catch(()=>{});});
+v.addEventListener('ended',()=>{box.classList.remove('on');v.controls=false;});})();
 </script>
 <script data-goatcounter="https://pulseoptimizer.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </body>
