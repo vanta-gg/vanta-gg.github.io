@@ -1,6 +1,6 @@
 {
  "Schema": 1,
- "Updated": "2026-12-11",
+ "Updated": "2026-12-12",
  "Tips": [
   {
    "Title": "Run your monitor at its full refresh rate, from the graphics card",
@@ -190,7 +190,7 @@
    "Tier": "1440p / 4K"
   }
  ],
- "RamSource": "Capital and Compute RAM tracker, December 11, 2026",
+ "RamSource": "Capital and Compute RAM tracker, December 12, 2026",
  "RamSourceUrl": "https://capitalandcompute.net/memory-prices/",
  "Ram": [
   {
@@ -288,6 +288,11 @@
    "Average": 422
   },
   {
+   "Date": "2025-12-28",
+   "Cheapest": 315,
+   "Average": 470
+  },
+  {
    "Date": "2025-12-31",
    "Cheapest": 315,
    "Average": 466
@@ -323,6 +328,11 @@
    "Average": 521
   },
   {
+   "Date": "2026-06-11",
+   "Cheapest": 360,
+   "Average": 558
+  },
+  {
    "Date": "2026-06-14",
    "Cheapest": 390,
    "Average": 561
@@ -338,6 +348,11 @@
    "Average": 561
   },
   {
+   "Date": "2026-08-05",
+   "Cheapest": 390,
+   "Average": 569
+  },
+  {
    "Date": "2026-08-08",
    "Cheapest": 390,
    "Average": 571
@@ -346,6 +361,11 @@
    "Date": "2026-09-08",
    "Cheapest": 396,
    "Average": 574
+  },
+  {
+   "Date": "2026-09-29",
+   "Cheapest": 396,
+   "Average": 588
   },
   {
    "Date": "2026-10-02",
@@ -433,9 +453,19 @@
    "Average": 627
   },
   {
+   "Date": "2026-11-21",
+   "Cheapest": 429,
+   "Average": 623
+  },
+  {
    "Date": "2026-11-24",
    "Cheapest": 429,
    "Average": 621
+  },
+  {
+   "Date": "2026-11-26",
+   "Cheapest": 429,
+   "Average": 623
   },
   {
    "Date": "2026-11-29",
@@ -443,9 +473,24 @@
    "Average": 623
   },
   {
+   "Date": "2026-12-01",
+   "Cheapest": 429,
+   "Average": 629
+  },
+  {
    "Date": "2026-12-02",
    "Cheapest": 429,
    "Average": 628
+  },
+  {
+   "Date": "2026-12-06",
+   "Cheapest": 429,
+   "Average": 634
+  },
+  {
+   "Date": "2026-12-10",
+   "Cheapest": 429,
+   "Average": 631
   }
  ],
  "Gear": [
@@ -708,6 +753,16 @@
    "Date": "2026-11-12"
   },
   {
+   "Tag": "RAM",
+   "Hot": false,
+   "Title": "That's five weeks of DDR5 spot price drops, people, is the memory crisis coming to an end? I wish it were so…",
+   "Body": "Consumer demand might be dropping but there's no sign of module price drops or an end in AI demand.",
+   "SourceName": "PC Gamer",
+   "SourceUrl": "https://www.pcgamer.com/hardware/memory/thats-five-weeks-of-ddr5-spot-price-drops-people-is-the-memory-crisis-coming-to-an-end-i-wish-it-were-so/",
+   "Date": "2026-12-11",
+   "Auto": true
+  },
+  {
    "Tag": "Coming",
    "Hot": false,
    "Title": "HP confirms laptops featuring AMD Zen 6 mobile processors will launch next summer",
@@ -735,36 +790,6 @@
    "SourceName": "Tom's Hardware",
    "SourceUrl": "https://www.tomshardware.com/pc-components/ssds/global-retail-ssd-shipments-fell-19-percent-in-2025-amid-sky-high-nand-prices-seven-of-the-top-10-brands-are-now-chinese-as-smaller-firms-get-pushed-out",
    "Date": "2026-12-09",
-   "Auto": true
-  },
-  {
-   "Tag": "Storage",
-   "Hot": false,
-   "Title": "NAND prices fell for the first time in nearly two years, and analysts now expect the memory crunch to ease sooner",
-   "Body": "The clearest signal came last month, when the contract price of a commodity NAND chip used in smartphones fell for the first time in nearly two years.",
-   "SourceName": "TechSpot",
-   "SourceUrl": "https://www.techspot.com/news/114889-memory-chip-prices-begin-fall-questions-mount-over.html",
-   "Date": "2026-12-09",
-   "Auto": true
-  },
-  {
-   "Tag": "Coming",
-   "Hot": false,
-   "Title": "Intel Core Ultra 9 4950K shows off its large NPU in Geekbench AI leak",
-   "Body": "Intel's upcoming Core Ultra 9 4950K from the Nova Lake family has popped up on Geekbench, showing an NPU that's multiple times faster than Arrow Lake.",
-   "SourceName": "Tom's Hardware",
-   "SourceUrl": "https://www.tomshardware.com/pc-components/cpus/intel-core-ultra-9-4950k-shows-off-its-large-npu-in-geekbench-ai-leak-28-core-nova-lake-cpu-surfaces-in-benchmark-rankings-ahead-of-release",
-   "Date": "2026-12-08",
-   "Auto": true
-  },
-  {
-   "Tag": "RAM",
-   "Hot": false,
-   "Title": "Things not expensive enough for you yet? Samsung has just the thing, with a reported 20% hike in DRAM prices – happy holidays, everyone",
-   "Body": "Bah, humbug, and so on.",
-   "SourceName": "PC Gamer",
-   "SourceUrl": "https://www.pcgamer.com/hardware/memory/things-not-expensive-enough-for-you-yet-samsung-has-just-the-thing-with-a-reported-20-percent-hike-in-dram-prices-happy-holidays-everyone/",
-   "Date": "2026-12-08",
    "Auto": true
   }
  ],
