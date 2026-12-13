@@ -744,6 +744,16 @@
  ],
  "News": [
   {
+   "Tag": "GPU",
+   "Hot": false,
+   "Title": "Intrepid developer releases version of Microsoft Word 1.0 running entirely on a GPU shader",
+   "Body": "An intrepid developer has released a version of Microsoft Word for Windows 1.0 that runs 'entirely inside WebGPU WGSL shaders.'",
+   "SourceName": "Tom's Hardware",
+   "SourceUrl": "https://www.tomshardware.com/software/microsoft-office/intrepid-developer-releases-version-of-microsoft-word-1-0-running-entirely-on-a-gpu-shader-late-1980s-word-processor-for-windows-runs-in-any-webgpu-capable-browser",
+   "Date": "2026-12-13",
+   "Auto": true
+  },
+  {
    "Tag": "RAM",
    "Hot": false,
    "Title": "That's five weeks of DDR5 spot price drops, people, is the memory crisis coming to an end? I wish it were so…",
@@ -761,16 +771,6 @@
    "SourceName": "TechSpot",
    "SourceUrl": "https://www.techspot.com/news/114917-hp-confirms-laptops-featuring-amd-zen-6-mobile.html",
    "Date": "2026-12-10",
-   "Auto": true
-  },
-  {
-   "Tag": "Storage",
-   "Hot": false,
-   "Title": "Global retail SSD shipments fell 19% in 2025 amid sky-high NAND prices",
-   "Body": "Retail SSD shipments worldwide took a 19% year-on-year hit thanks to high chip prices, lower demand, and NAND factories' continued focus on the enterprise space",
-   "SourceName": "Tom's Hardware",
-   "SourceUrl": "https://www.tomshardware.com/pc-components/ssds/global-retail-ssd-shipments-fell-19-percent-in-2025-amid-sky-high-nand-prices-seven-of-the-top-10-brands-are-now-chinese-as-smaller-firms-get-pushed-out",
-   "Date": "2026-12-09",
    "Auto": true
   }
  ],
