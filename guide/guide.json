@@ -1,6 +1,6 @@
 {
  "Schema": 1,
- "Updated": "2026-12-12",
+ "Updated": "2026-12-13",
  "Tips": [
   {
    "Title": "Run your monitor at its full refresh rate, from the graphics card",
@@ -190,7 +190,7 @@
    "Tier": "1440p / 4K"
   }
  ],
- "RamSource": "Capital and Compute RAM tracker, December 12, 2026",
+ "RamSource": "Capital and Compute RAM tracker, December 13, 2026",
  "RamSourceUrl": "https://capitalandcompute.net/memory-prices/",
  "Ram": [
   {
@@ -744,15 +744,6 @@
  ],
  "News": [
   {
-   "Tag": "GPU",
-   "Hot": false,
-   "Title": "Radeon cards may get scarcer until January",
-   "Body": "An unconfirmed report from China says AMD's gaming GPU supply is down 20 to 50% since October, with shortages lasting until January 2027. The RX 9070 XT's lowest UK price has already risen to £799.",
-   "SourceName": "Club386",
-   "SourceUrl": "https://www.club386.com/amd-gpu-supply-falls-by-up-to-50-percent-rumour/",
-   "Date": "2026-11-12"
-  },
-  {
    "Tag": "RAM",
    "Hot": false,
    "Title": "That's five weeks of DDR5 spot price drops, people, is the memory crisis coming to an end? I wish it were so…",
@@ -769,16 +760,6 @@
    "Body": "HP's confirmation comes after weeks of persistent rumors that AMD's Zen 6 mobile chips, codenamed Medusa Point, will debut at CES 2027 in January.",
    "SourceName": "TechSpot",
    "SourceUrl": "https://www.techspot.com/news/114917-hp-confirms-laptops-featuring-amd-zen-6-mobile.html",
-   "Date": "2026-12-10",
-   "Auto": true
-  },
-  {
-   "Tag": "GPU",
-   "Hot": true,
-   "Title": "Nvidia could bring back the RTX 3070 Ti as the GPU shortage worsens",
-   "Body": "The AI-driven memory crisis has led to a broken graphics card market in which our best advice for buying a new GPU is to not buy one.",
-   "SourceName": "TechSpot",
-   "SourceUrl": "https://www.techspot.com/news/114913-nvidia-could-bring-back-rtx-3070-ti-gpu.html",
    "Date": "2026-12-10",
    "Auto": true
   },
@@ -833,7 +814,6 @@
    "Enable Resizable BAR": "Activa Resizable BAR",
    "Ergonomic": "Ergonómico",
    "Fastest": "El más rápido",
-   "GPU": "GPU",
    "Games and Windows expect one. Without it you get crashes when memory runs out, not speed.": "Los juegos y Windows esperan que exista. Sin él tienes cierres cuando se acaba la memoria, no velocidad.",
    "Games on an SSD, and watch the temperatures": "Juegos en un SSD, y vigila las temperaturas",
    "Gaming value": "Mejor valor para jugar",
@@ -1059,8 +1039,6 @@
    "64 GB DDR5 (2×32)": "64 GB DDR5 (2×32)",
    "Tom's Hardware's best-value gaming CPU, at about $250.": "La CPU para juegos con mejor relación calidad-precio según Tom's Hardware, por unos $250.",
    "Strong in games and multitasking for about $200 to $220. Tom's Hardware and PC Gamer both pick it.": "Rinde bien en juegos y multitarea por unos $200 a $220. Tom's Hardware y PC Gamer la eligen.",
-   "Radeon cards may get scarcer until January": "Las Radeon podrían escasear hasta enero",
-   "An unconfirmed report from China says AMD's gaming GPU supply is down 20 to 50% since October, with shortages lasting until January 2027. The RX 9070 XT's lowest UK price has already risen to £799.": "Un informe no confirmado desde China dice que el suministro de GPU para juegos de AMD ha caído entre un 20 y un 50% desde octubre, con escasez hasta enero de 2027. El precio más bajo de la RX 9070 XT en Reino Unido ya ha subido a £799.",
    "Since May 2026, new NVIDIA drivers no longer include the NVIDIA Control Panel. The same settings are in the NVIDIA App (System and Graphics), or you can get the Control Panel free from the Microsoft Store.": "Desde mayo de 2026, los drivers nuevos de NVIDIA ya no incluyen el Panel de control de NVIDIA. Los mismos ajustes están en la NVIDIA App (System y Graphics), o puedes descargar el Panel de control gratis desde Microsoft Store.",
    "A clean install removes the old NVIDIA Control Panel. Use the NVIDIA App, or get the Control Panel back from the Microsoft Store.": "Una instalación limpia quita el antiguo Panel de control de NVIDIA. Usa la NVIDIA App o recupera el Panel de control desde Microsoft Store.",
    "NVIDIA App → Graphics → DLSS Override → Model Presets: pick Recommended, so older games use NVIDIA's current DLSS models. (The old \"Latest\" option was replaced by Recommended.)": "NVIDIA App → Gráficos → Anulación de DLSS → Preajustes de modelo: elige Recomendado, para que juegos antiguos usen los modelos DLSS actuales de NVIDIA. (La antigua opción \"Último\" se reemplazó por Recomendado.)",
@@ -1098,7 +1076,6 @@
    "Enable Resizable BAR": "Ative o Resizable BAR",
    "Ergonomic": "Ergonômico",
    "Fastest": "O mais rápido",
-   "GPU": "GPU",
    "Games and Windows expect one. Without it you get crashes when memory runs out, not speed.": "Jogos e o Windows esperam que exista. Sem ele você tem travamentos quando a memória acaba, não velocidade.",
    "Games on an SSD, and watch the temperatures": "Jogos num SSD, e fique de olho nas temperaturas",
    "Gaming value": "Melhor custo para jogos",
@@ -1324,8 +1301,6 @@
    "64 GB DDR5 (2×32)": "64 GB DDR5 (2×32)",
    "Tom's Hardware's best-value gaming CPU, at about $250.": "A CPU para jogos com melhor custo-benefício segundo a Tom's Hardware, por cerca de US$ 250.",
    "Strong in games and multitasking for about $200 to $220. Tom's Hardware and PC Gamer both pick it.": "Vai bem em jogos e multitarefa por cerca de US$ 200 a US$ 220. Tom's Hardware e PC Gamer a escolhem.",
-   "Radeon cards may get scarcer until January": "As Radeon podem ficar mais escassas até janeiro",
-   "An unconfirmed report from China says AMD's gaming GPU supply is down 20 to 50% since October, with shortages lasting until January 2027. The RX 9070 XT's lowest UK price has already risen to £799.": "Um relato não confirmado da China diz que a oferta de GPUs para jogos da AMD caiu de 20% a 50% desde outubro, com falta até janeiro de 2027. O menor preço da RX 9070 XT no Reino Unido já subiu para £799.",
    "Since May 2026, new NVIDIA drivers no longer include the NVIDIA Control Panel. The same settings are in the NVIDIA App (System and Graphics), or you can get the Control Panel free from the Microsoft Store.": "Desde maio de 2026, os drivers novos da NVIDIA não incluem mais o Painel de controle da NVIDIA. Os mesmos ajustes estão no NVIDIA App (System e Graphics), ou você pode baixar o Painel de controle de graça na Microsoft Store.",
    "A clean install removes the old NVIDIA Control Panel. Use the NVIDIA App, or get the Control Panel back from the Microsoft Store.": "Uma instalação limpa remove o antigo Painel de controle da NVIDIA. Use o NVIDIA App ou recupere o Painel de controle na Microsoft Store.",
    "NVIDIA App → Graphics → DLSS Override → Model Presets: pick Recommended, so older games use NVIDIA's current DLSS models. (The old \"Latest\" option was replaced by Recommended.)": "NVIDIA App → Gráficos → Substituição do DLSS → Predefinições de modelo: escolha Recomendado, para jogos antigos usarem os modelos DLSS atuais da NVIDIA. (A antiga opção \"Mais recente\" foi substituída por Recomendado.)",
