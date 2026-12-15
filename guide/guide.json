@@ -1,6 +1,6 @@
 {
  "Schema": 1,
- "Updated": "2026-12-13",
+ "Updated": "2026-12-15",
  "Tips": [
   {
    "Title": "Run your monitor at its full refresh rate, from the graphics card",
@@ -122,21 +122,21 @@
   {
    "Name": "GeForce RTX 5060",
    "Msrp": 299,
-   "Now": 449,
+   "Now": 461,
    "Lowest": 279,
    "Tier": "1080p"
   },
   {
    "Name": "Radeon RX 9060 XT 8GB",
    "Msrp": 299,
-   "Now": 539,
+   "Now": 509,
    "Lowest": 259,
    "Tier": "1080p"
   },
   {
    "Name": "GeForce RTX 5060 Ti 8GB",
    "Msrp": 379,
-   "Now": 519,
+   "Now": 509,
    "Lowest": 319,
    "Tier": "1080p"
   },
@@ -157,40 +157,40 @@
   {
    "Name": "Radeon RX 9070 GRE",
    "Msrp": 549,
-   "Now": 699,
+   "Now": 729,
    "Lowest": 499,
    "Tier": "1440p"
   },
   {
    "Name": "Radeon RX 9070",
    "Msrp": 549,
-   "Now": 919,
+   "Now": 869,
    "Lowest": 494,
    "Tier": "1440p"
   },
   {
    "Name": "GeForce RTX 5070",
    "Msrp": 549,
-   "Now": 799,
+   "Now": 899,
    "Lowest": 479,
    "Tier": "1440p"
   },
   {
    "Name": "Radeon RX 9070 XT",
    "Msrp": 599,
-   "Now": 999,
+   "Now": 1034,
    "Lowest": 599,
    "Tier": "1440p / 4K"
   },
   {
    "Name": "GeForce RTX 5070 Ti",
    "Msrp": 749,
-   "Now": 1479,
+   "Now": 1399,
    "Lowest": 729,
    "Tier": "1440p / 4K"
   }
  ],
- "RamSource": "Capital and Compute RAM tracker, December 13, 2026",
+ "RamSource": "Capital and Compute RAM tracker, December 15, 2026",
  "RamSourceUrl": "https://capitalandcompute.net/memory-prices/",
  "Ram": [
   {
@@ -746,31 +746,31 @@
   {
    "Tag": "GPU",
    "Hot": false,
+   "Title": "Sapphire Japan warns that AMD Radeon graphics card prices will get another hike soon",
+   "Body": "Sapphire Japan has dropped a heavy hint to suggest that its Radeon graphics card prices are set to rise again soon.",
+   "SourceName": "Tom's Hardware",
+   "SourceUrl": "https://www.tomshardware.com/pc-components/gpus/sapphire-japan-warns-that-amd-radeon-graphics-card-prices-will-get-another-hike-soon-dont-wait-too-long-recommends-the-firms-social-media-team",
+   "Date": "2026-12-14",
+   "Auto": true
+  },
+  {
+   "Tag": "GPU",
+   "Hot": true,
+   "Title": "Sapphire seems to be warning PC gamers of another incoming AMD GPU price hike",
+   "Body": "The Japanese X account is either warning gamers it's going to get even tougher...",
+   "SourceName": "PC Gamer",
+   "SourceUrl": "https://www.pcgamer.com/hardware/graphics-cards/sapphire-seems-to-be-warning-pc-gamers-of-another-incoming-amd-gpu-price-hike/",
+   "Date": "2026-12-14",
+   "Auto": true
+  },
+  {
+   "Tag": "GPU",
+   "Hot": false,
    "Title": "Intrepid developer releases version of Microsoft Word 1.0 running entirely on a GPU shader",
    "Body": "An intrepid developer has released a version of Microsoft Word for Windows 1.0 that runs 'entirely inside WebGPU WGSL shaders.'",
    "SourceName": "Tom's Hardware",
    "SourceUrl": "https://www.tomshardware.com/software/microsoft-office/intrepid-developer-releases-version-of-microsoft-word-1-0-running-entirely-on-a-gpu-shader-late-1980s-word-processor-for-windows-runs-in-any-webgpu-capable-browser",
    "Date": "2026-12-13",
-   "Auto": true
-  },
-  {
-   "Tag": "RAM",
-   "Hot": false,
-   "Title": "That's five weeks of DDR5 spot price drops, people, is the memory crisis coming to an end? I wish it were so…",
-   "Body": "Consumer demand might be dropping but there's no sign of module price drops or an end in AI demand.",
-   "SourceName": "PC Gamer",
-   "SourceUrl": "https://www.pcgamer.com/hardware/memory/thats-five-weeks-of-ddr5-spot-price-drops-people-is-the-memory-crisis-coming-to-an-end-i-wish-it-were-so/",
-   "Date": "2026-12-11",
-   "Auto": true
-  },
-  {
-   "Tag": "Coming",
-   "Hot": false,
-   "Title": "HP confirms laptops featuring AMD Zen 6 mobile processors will launch next summer",
-   "Body": "HP's confirmation comes after weeks of persistent rumors that AMD's Zen 6 mobile chips, codenamed Medusa Point, will debut at CES 2027 in January.",
-   "SourceName": "TechSpot",
-   "SourceUrl": "https://www.techspot.com/news/114917-hp-confirms-laptops-featuring-amd-zen-6-mobile.html",
-   "Date": "2026-12-10",
    "Auto": true
   }
  ],
