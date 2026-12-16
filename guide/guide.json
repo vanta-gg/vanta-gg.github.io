@@ -746,6 +746,16 @@
   {
    "Tag": "RAM",
    "Hot": false,
+   "Title": "Nvidia Shield 2 running Android 16 with 4GB of RAM leaked in open-source YouTube code",
+   "Body": "A GitHub pull request in the official YouTube Cobalt project mentions an Nvidia Shield 2 explicitly, including a new darcy_nova codename.",
+   "SourceName": "Tom's Hardware",
+   "SourceUrl": "https://www.tomshardware.com/tech-industry/nvidia-shield-2-running-android-16-with-4gb-of-ram-leaked-in-open-source-youtube-code-github-commit-suggests-developers-are-already-testing-the-product",
+   "Date": "2026-12-16",
+   "Auto": true
+  },
+  {
+   "Tag": "RAM",
+   "Hot": false,
    "Title": "Microsoft rewrites Xbox PC app in Rust, cutting start-up time to 1.7 seconds and RAM usage by up to 70%",
    "Body": "A new version of the Xbox app for PC, released to Xbox Insider testers, has been rewritten in Rust to reportedly improve memory usage by up to 70%.",
    "SourceName": "Tom's Hardware",
@@ -761,26 +771,6 @@
    "SourceName": "Tom's Hardware",
    "SourceUrl": "https://www.tomshardware.com/pc-components/gpus/sapphire-japan-warns-that-amd-radeon-graphics-card-prices-will-get-another-hike-soon-dont-wait-too-long-recommends-the-firms-social-media-team",
    "Date": "2026-12-14",
-   "Auto": true
-  },
-  {
-   "Tag": "GPU",
-   "Hot": true,
-   "Title": "Sapphire seems to be warning PC gamers of another incoming AMD GPU price hike",
-   "Body": "The Japanese X account is either warning gamers it's going to get even tougher...",
-   "SourceName": "PC Gamer",
-   "SourceUrl": "https://www.pcgamer.com/hardware/graphics-cards/sapphire-seems-to-be-warning-pc-gamers-of-another-incoming-amd-gpu-price-hike/",
-   "Date": "2026-12-14",
-   "Auto": true
-  },
-  {
-   "Tag": "GPU",
-   "Hot": false,
-   "Title": "Intrepid developer releases version of Microsoft Word 1.0 running entirely on a GPU shader",
-   "Body": "An intrepid developer has released a version of Microsoft Word for Windows 1.0 that runs 'entirely inside WebGPU WGSL shaders.'",
-   "SourceName": "Tom's Hardware",
-   "SourceUrl": "https://www.tomshardware.com/software/microsoft-office/intrepid-developer-releases-version-of-microsoft-word-1-0-running-entirely-on-a-gpu-shader-late-1980s-word-processor-for-windows-runs-in-any-webgpu-capable-browser",
-   "Date": "2026-12-13",
    "Auto": true
   }
  ],
