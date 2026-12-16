@@ -1,6 +1,6 @@
 {
  "Schema": 1,
- "Updated": "2026-12-15",
+ "Updated": "2026-12-16",
  "Tips": [
   {
    "Title": "Run your monitor at its full refresh rate, from the graphics card",
@@ -190,7 +190,7 @@
    "Tier": "1440p / 4K"
   }
  ],
- "RamSource": "Capital and Compute RAM tracker, December 15, 2026",
+ "RamSource": "Capital and Compute RAM tracker, December 16, 2026",
  "RamSourceUrl": "https://capitalandcompute.net/memory-prices/",
  "Ram": [
   {
@@ -743,6 +743,16 @@
   "At least a 1-year warranty with parts and labor."
  ],
  "News": [
+  {
+   "Tag": "RAM",
+   "Hot": false,
+   "Title": "Microsoft rewrites Xbox PC app in Rust, cutting start-up time to 1.7 seconds and RAM usage by up to 70%",
+   "Body": "A new version of the Xbox app for PC, released to Xbox Insider testers, has been rewritten in Rust to reportedly improve memory usage by up to 70%.",
+   "SourceName": "Tom's Hardware",
+   "SourceUrl": "https://www.tomshardware.com/software/windows/microsoft-rewrites-xbox-pc-app-in-rust-cutting-start-up-time-to-1-7-seconds-and-ram-usage-by-up-to-70-percent-experimental-preview-build-now-live-for-xbox-insiders-to-begin-testing",
+   "Date": "2026-12-15",
+   "Auto": true
+  },
   {
    "Tag": "GPU",
    "Hot": false,
