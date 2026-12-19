@@ -1,6 +1,6 @@
 {
  "Schema": 1,
- "Updated": "2026-12-18",
+ "Updated": "2026-12-19",
  "Tips": [
   {
    "Title": "Run your monitor at its full refresh rate, from the graphics card",
@@ -190,7 +190,7 @@
    "Tier": "1440p / 4K"
   }
  ],
- "RamSource": "Capital and Compute RAM tracker, December 18, 2026",
+ "RamSource": "Capital and Compute RAM tracker, December 19, 2026",
  "RamSourceUrl": "https://capitalandcompute.net/memory-prices/",
  "Ram": [
   {
@@ -781,36 +781,6 @@
    "SourceName": "Tom's Hardware",
    "SourceUrl": "https://www.tomshardware.com/pc-components/ddr5/finished-32gb-ddr5-rdimm-spot-prices-fall-roughly-38-percent-signaling-possible-downstream-relief-while-contract-pricing-remains-stubbornly-high",
    "Date": "2026-12-17",
-   "Auto": true
-  },
-  {
-   "Tag": "CPU",
-   "Hot": false,
-   "Title": "GTA 6 on PC Could Be Rough: Ryzen 3600 vs. 5800X3D Revisited",
-   "Body": "We revisit the Ryzen 5 3600 and Ryzen 7 5800X3D across 14 modern games to see how AMD's aging AM4 platform holds up and what the results could mean for running GTA 6 on PC .",
-   "SourceName": "TechSpot",
-   "SourceUrl": "https://www.techspot.com/review/3208-gta-6-cpu-test-ryzen/",
-   "Date": "2026-12-17",
-   "Auto": true
-  },
-  {
-   "Tag": "Coming",
-   "Hot": false,
-   "Title": "Intel's upcoming Nova Lake Core Ultra 7 4850K beats last-gen flagship 270K Plus by 10% in leaked multi-core test",
-   "Body": "Leaked multi-core benchmarks show Intel’s Core Ultra 7 4850K beating the Core Ultra 7 270K Plus by 10%, while an early Core Ultra 5 4650KF sample lags behind.",
-   "SourceName": "Tom's Hardware",
-   "SourceUrl": "https://www.tomshardware.com/pc-components/cpus/core-ultra-7-4850k-tops-270k-plus-by-10-percent-in-leaked-multi-core-test-yet-core-ultra-5-4650kf-sample-stumbles",
-   "Date": "2026-12-16",
-   "Auto": true
-  },
-  {
-   "Tag": "RAM",
-   "Hot": false,
-   "Title": "Nvidia Shield 2 running Android 16 with 4GB of RAM leaked in open-source YouTube code",
-   "Body": "A GitHub pull request in the official YouTube Cobalt project mentions an Nvidia Shield 2 explicitly, including a new darcy_nova codename.",
-   "SourceName": "Tom's Hardware",
-   "SourceUrl": "https://www.tomshardware.com/tech-industry/nvidia-shield-2-running-android-16-with-4gb-of-ram-leaked-in-open-source-youtube-code-github-commit-suggests-developers-are-already-testing-the-product",
-   "Date": "2026-12-16",
    "Auto": true
   }
  ],
