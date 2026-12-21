@@ -1,6 +1,6 @@
 {
  "Schema": 1,
- "Updated": "2026-12-20",
+ "Updated": "2026-12-21",
  "Tips": [
   {
    "Title": "Run your monitor at its full refresh rate, from the graphics card",
@@ -129,14 +129,14 @@
   {
    "Name": "Radeon RX 9060 XT 8GB",
    "Msrp": 299,
-   "Now": 509,
+   "Now": 679,
    "Lowest": 259,
    "Tier": "1080p"
   },
   {
    "Name": "GeForce RTX 5060 Ti 8GB",
    "Msrp": 379,
-   "Now": 509,
+   "Now": 529,
    "Lowest": 319,
    "Tier": "1080p"
   },
@@ -150,7 +150,7 @@
   {
    "Name": "GeForce RTX 5060 Ti 16GB",
    "Msrp": 429,
-   "Now": 799,
+   "Now": 829,
    "Lowest": 379,
    "Tier": "1080p / 1440p"
   },
@@ -171,14 +171,14 @@
   {
    "Name": "GeForce RTX 5070",
    "Msrp": 549,
-   "Now": 899,
+   "Now": 919,
    "Lowest": 479,
    "Tier": "1440p"
   },
   {
    "Name": "Radeon RX 9070 XT",
    "Msrp": 599,
-   "Now": 1034,
+   "Now": 999,
    "Lowest": 599,
    "Tier": "1440p / 4K"
   },
@@ -190,7 +190,7 @@
    "Tier": "1440p / 4K"
   }
  ],
- "RamSource": "Capital and Compute RAM tracker, December 20, 2026",
+ "RamSource": "Capital and Compute RAM tracker, December 21, 2026",
  "RamSourceUrl": "https://capitalandcompute.net/memory-prices/",
  "Ram": [
   {
@@ -744,6 +744,46 @@
  ],
  "News": [
   {
+   "Tag": "GPU",
+   "Hot": false,
+   "Title": "Renegade modder unlocks an NVIDIA A30X to double the GPU core count using a $5 Raspberry Pi — hacked GA100 jumps from 56 to 112 SMs, out-speccing a stock A100",
+   "Body": "Modder Greg Sky bypassed factory fusing to enable 50 extra SMs on the Ampere-based card, though its 230W power limit still keeps full performance in check.",
+   "SourceName": "Tom's Hardware",
+   "SourceUrl": "https://www.tomshardware.com/pc-components/gpus/renegade-modder-unlocks-an-nvidia-a30x-to-double-the-gpu-core-count-using-a-usd5-raspberry-pi-hacked-ga100-jumps-from-56-to-112-sms-out-speccing-a-stock-a100",
+   "Date": "2026-12-21",
+   "Auto": true
+  },
+  {
+   "Tag": "GPU",
+   "Hot": false,
+   "Title": "Japanese retailer slashes AMD Radeon RX 9000 prices up to 29% ahead of rumored January hikes",
+   "Body": "Japanese retailer discounts select AMD Radeon RX 9000-series graphics cards amid rumors about AMD's planned hikes of GPU and memory pricing in 2027.",
+   "SourceName": "Tom's Hardware",
+   "SourceUrl": "https://www.tomshardware.com/pc-components/gpus/japanese-retailer-slashes-amd-radeon-rx-9000-prices-up-to-29-percent-ahead-of-rumored-january-hikes-two-of-three-rx-9000-deals-sold-out-leaving-a-usd929-rx-9070-xt-oc",
+   "Date": "2026-12-21",
+   "Auto": true
+  },
+  {
+   "Tag": "RAM",
+   "Hot": false,
+   "Title": "Score 32GB of DDR5 for $294 in this 9800X3D barebones bundle, $145 cheaper than buying it separately",
+   "Body": "Grab RAM for just $295 with the AMD Ryzen 7 9800X3D and an Asus X870E gaming motherboard in this Newegg combo bundle for $1,028.98 with a $205 discount.",
+   "SourceName": "Tom's Hardware",
+   "SourceUrl": "https://www.tomshardware.com/pc-components/score-32gb-of-ddr5-for-usd294-in-this-9800x3d-barebones-bundle-usd145-cheaper-than-buying-it-separately-newegg-deal-saves-usd205-and-comes-with-an-asus-x870e-motherboard-and-a-free-usd85-msi-aio-cooler",
+   "Date": "2026-12-21",
+   "Auto": true
+  },
+  {
+   "Tag": "Coming",
+   "Hot": true,
+   "Title": "It's a Christmas miracle! The last AMD GPU price hike of the year has been cancelled... to save more misery until 2027",
+   "Body": "A planned December price rise is reportedly being postponed in favour of an even bigger bump in the new year.",
+   "SourceName": "PC Gamer",
+   "SourceUrl": "https://www.pcgamer.com/hardware/graphics-cards/its-a-christmas-miracle-the-last-amd-gpu-price-hike-of-the-year-has-been-cancelled-to-save-more-misery-until-2027/",
+   "Date": "2026-12-21",
+   "Auto": true
+  },
+  {
    "Tag": "Coming",
    "Hot": false,
    "Title": "GeForce Now gets dynamic HDR on Samsung TVs next year",
@@ -761,16 +801,6 @@
    "SourceName": "Tom's Hardware",
    "SourceUrl": "https://www.tomshardware.com/pc-components/ram/memory-shortage-pushes-brand-new-gaming-pcs-to-ship-with-used-ram-unitcom-pairs-a-single-refurbished-16gb-ddr4-stick-with-ryzen-chip-starting-at-usd1-112",
    "Date": "2026-12-19",
-   "Auto": true
-  },
-  {
-   "Tag": "Storage",
-   "Hot": false,
-   "Title": "Consumer external SSD prices plunge by up to 60% in Japan",
-   "Body": "Buffalo's price cuts are exclusive to the Japanese market and only apply to external SSDs.",
-   "SourceName": "Tom's Hardware",
-   "SourceUrl": "https://www.tomshardware.com/pc-components/ssds/consumer-ssd-prices-finally-start-falling-in-asia-japanese-brand-buffalo-slashes-external-drive-prices-by-up-to-60-percent-as-nand-pricing-falls-globally",
-   "Date": "2026-12-17",
    "Auto": true
   }
  ],
