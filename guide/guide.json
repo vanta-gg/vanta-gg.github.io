@@ -1,6 +1,6 @@
 {
  "Schema": 1,
- "Updated": "2026-12-21",
+ "Updated": "2026-12-22",
  "Tips": [
   {
    "Title": "Run your monitor at its full refresh rate, from the graphics card",
@@ -190,7 +190,7 @@
    "Tier": "1440p / 4K"
   }
  ],
- "RamSource": "Capital and Compute RAM tracker, December 21, 2026",
+ "RamSource": "Capital and Compute RAM tracker, December 22, 2026",
  "RamSourceUrl": "https://capitalandcompute.net/memory-prices/",
  "Ram": [
   {
@@ -746,16 +746,6 @@
   {
    "Tag": "GPU",
    "Hot": false,
-   "Title": "Renegade modder unlocks an NVIDIA A30X to double the GPU core count using a $5 Raspberry Pi — hacked GA100 jumps from 56 to 112 SMs, out-speccing a stock A100",
-   "Body": "Modder Greg Sky bypassed factory fusing to enable 50 extra SMs on the Ampere-based card, though its 230W power limit still keeps full performance in check.",
-   "SourceName": "Tom's Hardware",
-   "SourceUrl": "https://www.tomshardware.com/pc-components/gpus/renegade-modder-unlocks-an-nvidia-a30x-to-double-the-gpu-core-count-using-a-usd5-raspberry-pi-hacked-ga100-jumps-from-56-to-112-sms-out-speccing-a-stock-a100",
-   "Date": "2026-12-21",
-   "Auto": true
-  },
-  {
-   "Tag": "GPU",
-   "Hot": false,
    "Title": "Japanese retailer slashes AMD Radeon RX 9000 prices up to 29% ahead of rumored January hikes",
    "Body": "Japanese retailer discounts select AMD Radeon RX 9000-series graphics cards amid rumors about AMD's planned hikes of GPU and memory pricing in 2027.",
    "SourceName": "Tom's Hardware",
@@ -791,16 +781,6 @@
    "SourceName": "TechSpot",
    "SourceUrl": "https://www.techspot.com/news/115034-geforce-now-gets-dynamic-hdr-samsung-tvs-next.html",
    "Date": "2026-12-20",
-   "Auto": true
-  },
-  {
-   "Tag": "RAM",
-   "Hot": true,
-   "Title": "Memory shortage pushes brand-new gaming PCs to ship with used RAM",
-   "Body": "Unitcom introduced the Memory Re line of gaming PCs, which paired an AMD Ryzen 7 5700X CPU with a single refurbished 16GB DDR4-3200 memory module.",
-   "SourceName": "Tom's Hardware",
-   "SourceUrl": "https://www.tomshardware.com/pc-components/ram/memory-shortage-pushes-brand-new-gaming-pcs-to-ship-with-used-ram-unitcom-pairs-a-single-refurbished-16gb-ddr4-stick-with-ryzen-chip-starting-at-usd1-112",
-   "Date": "2026-12-19",
    "Auto": true
   }
  ],
