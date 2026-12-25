@@ -1,6 +1,6 @@
 {
  "Schema": 1,
- "Updated": "2026-12-24",
+ "Updated": "2026-12-25",
  "Tips": [
   {
    "Title": "Run your monitor at its full refresh rate, from the graphics card",
@@ -190,7 +190,7 @@
    "Tier": "1440p / 4K"
   }
  ],
- "RamSource": "Capital and Compute RAM tracker, December 24, 2026",
+ "RamSource": "Capital and Compute RAM tracker, December 25, 2026",
  "RamSourceUrl": "https://capitalandcompute.net/memory-prices/",
  "Ram": [
   {
