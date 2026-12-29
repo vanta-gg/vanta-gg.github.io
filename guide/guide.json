@@ -1,6 +1,6 @@
 {
  "Schema": 1,
- "Updated": "2026-12-28",
+ "Updated": "2026-12-29",
  "Tips": [
   {
    "Title": "Run your monitor at its full refresh rate, from the graphics card",
@@ -190,7 +190,7 @@
    "Tier": "1440p / 4K"
   }
  ],
- "RamSource": "Capital and Compute RAM tracker, December 28, 2026",
+ "RamSource": "Capital and Compute RAM tracker, December 29, 2026",
  "RamSourceUrl": "https://capitalandcompute.net/memory-prices/",
  "Ram": [
   {
@@ -801,31 +801,31 @@
   {
    "Tag": "RAM",
    "Hot": false,
-   "Title": "TrendForce forecasts mild NAND flash oversupply and improving DRAM supply in 2027 — stricter US government rules against remote AI GPU access from China squeeze cloud service provider revenues, tightening spending plans",
-   "Body": "Semiconductor analyst firm TrendForce says that the U.S.",
+   "Title": "Soaring PC hardware prices fuel workplace GPU, RAM, and SSD hardware theft in South Korea — $128,000 SK hynix RAM heist, stolen battery-plant SSDs, and warehouse GPU theft detailed",
+   "Body": "Thieves in South Korea are increasingly targeting used PC components, and even stealing SSDs, GPUs, and memory from machines on the factory floor.",
    "SourceName": "Tom's Hardware",
-   "SourceUrl": "https://www.tomshardware.com/pc-components/ddr5/trendforce-forecasts-mild-nand-flash-oversupply-and-improving-dram-supply-in-2027-stricter-us-government-rules-against-remote-ai-gpu-access-from-china-squeeze-cloud-service-provider-revenues-tightening-spending-plans",
-   "Date": "2026-12-23",
+   "SourceUrl": "https://www.tomshardware.com/pc-components/ram/soaring-pc-hardware-prices-fuel-workplace-gpu-ram-and-ssd-hardware-theft-in-south-korea-usd128-000-sk-hynix-ram-heist-stolen-battery-plant-ssds-and-warehouse-gpu-theft-detailed",
+   "Date": "2026-12-29",
    "Auto": true
   },
   {
    "Tag": "GPU",
    "Hot": false,
-   "Title": "Japanese retailer slashes AMD Radeon RX 9000 prices up to 29% ahead of rumored January hikes",
-   "Body": "Japanese retailer discounts select AMD Radeon RX 9000-series graphics cards amid rumors about AMD's planned hikes of GPU and memory pricing in 2027.",
+   "Title": "South Korea emerges as a new route for RTX 5090 smuggling into China, triples prices to $12,000",
+   "Body": "RTX 5090 graphics cards bearing Korean warranty stickers have reportedly surfaced in Shenzhen, raising concerns that South Korea could become a major GPU diversion route.",
    "SourceName": "Tom's Hardware",
-   "SourceUrl": "https://www.tomshardware.com/pc-components/gpus/japanese-retailer-slashes-amd-radeon-rx-9000-prices-up-to-29-percent-ahead-of-rumored-january-hikes-two-of-three-rx-9000-deals-sold-out-leaving-a-usd929-rx-9070-xt-oc",
-   "Date": "2026-12-21",
+   "SourceUrl": "https://www.tomshardware.com/pc-components/gpus/south-korea-emerges-as-a-new-route-for-rtx-5090-smuggling-into-china-gpus-reportedly-surface-with-korean-market-warranty-stickers",
+   "Date": "2026-12-29",
    "Auto": true
   },
   {
-   "Tag": "Coming",
-   "Hot": true,
-   "Title": "It's a Christmas miracle! The last AMD GPU price hike of the year has been cancelled... to save more misery until 2027",
-   "Body": "A planned December price rise is reportedly being postponed in favour of an even bigger bump in the new year.",
-   "SourceName": "PC Gamer",
-   "SourceUrl": "https://www.pcgamer.com/hardware/graphics-cards/its-a-christmas-miracle-the-last-amd-gpu-price-hike-of-the-year-has-been-cancelled-to-save-more-misery-until-2027/",
-   "Date": "2026-12-21",
+   "Tag": "GPU",
+   "Hot": false,
+   "Title": "MSI's RTX 5070 gaming laptop gets massive $900 price cut at Best Buy",
+   "Body": "MSI's budget-friendly gaming laptop combines a 144 Hz Full HD display, Ryzen 7 processor, and Nvidia RTX 5070 graphics.",
+   "SourceName": "Tom's Hardware",
+   "SourceUrl": "https://www.tomshardware.com/pc-components/msis-rtx-5070-gaming-laptop-gets-massive-usd900-price-cut-at-best-buy-grab-the-thin-and-light-cyborg-a15-ai-for-just-usd1-199",
+   "Date": "2026-12-27",
    "Auto": true
   }
  ],
