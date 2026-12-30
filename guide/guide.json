@@ -1,6 +1,6 @@
 {
  "Schema": 1,
- "Updated": "2026-12-29",
+ "Updated": "2026-12-30",
  "Tips": [
   {
    "Title": "Run your monitor at its full refresh rate, from the graphics card",
@@ -190,7 +190,7 @@
    "Tier": "1440p / 4K"
   }
  ],
- "RamSource": "Capital and Compute RAM tracker, December 29, 2026",
+ "RamSource": "Capital and Compute RAM tracker, December 30, 2026",
  "RamSourceUrl": "https://capitalandcompute.net/memory-prices/",
  "Ram": [
   {
@@ -801,7 +801,7 @@
   {
    "Tag": "RAM",
    "Hot": false,
-   "Title": "Soaring PC hardware prices fuel workplace GPU, RAM, and SSD hardware theft in South Korea — $128,000 SK hynix RAM heist, stolen battery-plant SSDs, and warehouse GPU theft detailed",
+   "Title": "Soaring PC hardware prices fuel workplace GPU, RAM, and SSD hardware theft in South Korea",
    "Body": "Thieves in South Korea are increasingly targeting used PC components, and even stealing SSDs, GPUs, and memory from machines on the factory floor.",
    "SourceName": "Tom's Hardware",
    "SourceUrl": "https://www.tomshardware.com/pc-components/ram/soaring-pc-hardware-prices-fuel-workplace-gpu-ram-and-ssd-hardware-theft-in-south-korea-usd128-000-sk-hynix-ram-heist-stolen-battery-plant-ssds-and-warehouse-gpu-theft-detailed",
@@ -819,13 +819,13 @@
    "Auto": true
   },
   {
-   "Tag": "GPU",
-   "Hot": false,
-   "Title": "MSI's RTX 5070 gaming laptop gets massive $900 price cut at Best Buy",
-   "Body": "MSI's budget-friendly gaming laptop combines a 144 Hz Full HD display, Ryzen 7 processor, and Nvidia RTX 5070 graphics.",
-   "SourceName": "Tom's Hardware",
-   "SourceUrl": "https://www.tomshardware.com/pc-components/msis-rtx-5070-gaming-laptop-gets-massive-usd900-price-cut-at-best-buy-grab-the-thin-and-light-cyborg-a15-ai-for-just-usd1-199",
-   "Date": "2026-12-27",
+   "Tag": "RAM",
+   "Hot": true,
+   "Title": "A memory shortage has people stealing RAM, SSDs, and GPUs from their own employers",
+   "Body": "In South Korea, a former subcontractor that worked with SK Hynix was recently convicted for stealing and selling roughly $128,000 worth of memory from the company.",
+   "SourceName": "TechSpot",
+   "SourceUrl": "https://www.techspot.com/news/115152-rising-pc-hardware-prices-spark-wave-workplace-component.html",
+   "Date": "2026-12-29",
    "Auto": true
   }
  ],
