@@ -1,6 +1,6 @@
 {
  "Schema": 1,
- "Updated": "2026-12-30",
+ "Updated": "2026-12-31",
  "Tips": [
   {
    "Title": "Run your monitor at its full refresh rate, from the graphics card",
@@ -190,7 +190,7 @@
    "Tier": "1440p / 4K"
   }
  ],
- "RamSource": "Capital and Compute RAM tracker, December 30, 2026",
+ "RamSource": "Capital and Compute RAM tracker, December 31, 2026",
  "RamSourceUrl": "https://capitalandcompute.net/memory-prices/",
  "Ram": [
   {
@@ -822,7 +822,7 @@
    "Tag": "RAM",
    "Hot": true,
    "Title": "A memory shortage has people stealing RAM, SSDs, and GPUs from their own employers",
-   "Body": "In South Korea, a former subcontractor that worked with SK Hynix was recently convicted for stealing and selling roughly $128,000 worth of memory from the company.",
+   "Body": "In South Korea, a former employee of an SK Hynix subcontractor was sentenced to 18 months in prison for stealing and selling roughly $128,000 worth of memory from the chipmaker.",
    "SourceName": "TechSpot",
    "SourceUrl": "https://www.techspot.com/news/115152-rising-pc-hardware-prices-spark-wave-workplace-component.html",
    "Date": "2026-12-29",
