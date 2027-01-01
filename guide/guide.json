@@ -1,6 +1,6 @@
 {
  "Schema": 1,
- "Updated": "2026-12-31",
+ "Updated": "2027-01-01",
  "Tips": [
   {
    "Title": "Run your monitor at its full refresh rate, from the graphics card",
@@ -109,7 +109,7 @@
    "Body": "Windows 11 already gives games the timer they ask for, and forcing it for everything raises power use."
   }
  ],
- "GpuSource": "Tom's Hardware GPU price tracker, December 2026",
+ "GpuSource": "Tom's Hardware GPU price tracker, January 2027",
  "GpuSourceUrl": "https://www.tomshardware.com/pc-components/gpus/lowest-gpu-prices-tracking",
  "Gpus": [
   {
@@ -190,7 +190,7 @@
    "Tier": "1440p / 4K"
   }
  ],
- "RamSource": "Capital and Compute RAM tracker, December 31, 2026",
+ "RamSource": "Capital and Compute RAM tracker, January 1, 2027",
  "RamSourceUrl": "https://capitalandcompute.net/memory-prices/",
  "Ram": [
   {
